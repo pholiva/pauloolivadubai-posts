@@ -32,7 +32,7 @@ em{font-style:italic;color:var(--tan)}
 /* mapa */
 .stage{position:fixed;inset:0;overflow:hidden;background:#101820}
 .layer{position:absolute;left:0;right:0;top:calc(-1*var(--top));bottom:0;will-change:transform,opacity;transform-origin:50% 50%}
-.layer iframe{display:block;width:100%;height:100%;border:0;pointer-events:none;background:#101820}
+.layer iframe{display:block;width:100%;height:100%;border:0;pointer-events:none;background:#101820;opacity:0;transition:opacity .8s}.layer.ok iframe{opacity:1}
 .shade{position:fixed;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(11,10,9,.88) 0,rgba(11,10,9,.35) 34%,rgba(11,10,9,0) 52%,rgba(11,10,9,.25) 66%,rgba(11,10,9,.78) 100%);transition:opacity .8s}
 
 /* abertura */
@@ -63,17 +63,21 @@ em{font-style:italic;color:var(--tan)}
 
 /* voo */
 .chip{position:fixed;left:50%;top:calc(50% + 34px);transform:translateX(-50%);opacity:0;transition:opacity .4s;background:rgba(11,10,9,.8);border:1px solid var(--line);padding:8px 14px;pointer-events:none;white-space:nowrap}
-.marker{position:fixed;left:50%;top:calc(50% - var(--top)/2);width:22px;height:22px;margin:-30px 0 0 -11px;opacity:0;pointer-events:none}
+.marker{position:fixed;left:50%;top:50%;width:22px;height:22px;margin:-30px 0 0 -11px;opacity:0;pointer-events:none}
 .marker:before{content:"";position:absolute;inset:0;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--tan);box-shadow:0 6px 18px rgba(0,0,0,.5)}
 .marker:after{content:"";position:absolute;left:7px;top:7px;width:8px;height:8px;border-radius:50%;background:var(--bk)}
 .marker.on{animation:drop .6s cubic-bezier(.3,1.4,.5,1) forwards}
 @keyframes drop{from{opacity:0;transform:translateY(-26px)}to{opacity:1;transform:none}}
 
 /* painel do projeto */
-.sheet{position:fixed;left:0;right:0;bottom:0;max-height:78dvh;overflow:auto;background:linear-gradient(180deg,rgba(11,10,9,.86),rgba(11,10,9,.97));border-top:1px solid var(--line);padding:22px max(5vw,20px) max(22px,env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.sheet{position:fixed;left:0;right:0;bottom:0;max-height:64dvh;overflow:auto;background:linear-gradient(180deg,rgba(11,10,9,.86),rgba(11,10,9,.97));border-top:1px solid var(--line);padding:22px max(5vw,20px) max(22px,env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
 .sheet.on{transform:none}
-.sheet h2{margin:6px 0 8px;font:400 clamp(32px,5vw,44px)/1.04 "Cormorant Garamond",serif}
-.sheet p{margin:0 0 14px;color:var(--mut);max-width:52ch}
+.sheet h2{margin:6px 0 8px;font:400 clamp(30px,5vw,44px)/1.04 "Cormorant Garamond",serif}
+.price{font:400 22px/1.2 "Cormorant Garamond",serif;margin:0 0 2px}.price b{font-weight:500}
+.meta{font-size:13px;color:var(--mut);margin:0 0 16px}
+.lnk{display:inline-flex;align-items:center;min-height:44px;padding:0 6px;font:500 11px/1 "Jost",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
+.lnk:hover{color:var(--tan)}
+.sheet p{margin:0 0 12px;color:var(--mut);max-width:52ch;font-size:15px}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:0 0 16px}
 .facts div{background:var(--bk);padding:10px 10px 11px}
 .facts b{display:block;font:500 9px/1.3 "Jost",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--tan);margin-bottom:3px}
@@ -120,13 +124,13 @@ em{font-style:italic;color:var(--tan)}
   .sheet{left:max(4vw,28px);right:auto;bottom:max(4vh,28px);width:440px;max-height:calc(100dvh - 120px);border:1px solid var(--line)}
   .sheet{transform:translateX(calc(-100% - 60px))}
   .sheet.on{transform:none}
-  .cards{justify-content:center}
+  .card:first-child{margin-left:auto}.card:last-child{margin-right:auto}
 }
 @media(max-width:600px){
   .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
   .facts div:first-child{grid-column:1/-1}
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.sig{clip-path:none}}
+@media(prefers-reduced-motion:reduce){html:not(.motion) *{animation:none!important;transition:none!important}html:not(.motion) .sig{clip-path:none}}
 body.fly .intro{opacity:0;pointer-events:none}
 body.fly .intro *{pointer-events:none}
 </style>
@@ -234,13 +238,15 @@ const P = [
     [B+'cxzFSZn-hWUuz3CxNZ6rM5dO9J4/tM-fiA/Balcony_Palm_View.jpg','Varanda','De frente pra Palm Jumeirah']]}
 ];
 const NEY = 'Em novembro de 2024 o Neymar comprou aqui uma cobertura da coleção Sky Mansion por AED 200 milhões, cerca de US$ 54 milhões, com piscina privativa e elevador que leva o carro até o apartamento.';
+const NEYS = 'Em 2024 o Neymar comprou aqui uma cobertura de AED 200 milhões, cerca de US$ 54 milhões.';
 const NEYSRC = 'Fonte: Gulf News e The National, novembro de 2024.';
 const FINE = 'Valores de lista, plano de pagamento e previsão de entrega conforme o Reelly em 1º de dezembro de 2026, sujeitos a alteração pela incorporadora. Dólar pela paridade fixa de 3,6725 AED. Imagens ilustrativas da incorporadora.';
 const C = {lat:25.16, lng:55.247};
 const TOP = 56, $ = s => document.getElementById(s);
 const stage = $('stage'), pinsEl = $('pins'), cards = $('cards'), sheet = $('sheet'), chip = $('chip'), marker = $('marker'), back = $('back');
 const tour = $('tour'), fin = $('final');
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches && !/motion=1/.test(location.search);
+if (!reduce) document.documentElement.classList.add('motion');
 let Z0 = 0, intro = null, layers = [], cur = null, busy = false, slideI = 0, timer = 0;
 
 const url = (lat, lng, z) => `https://maps.google.com/maps?ll=${lat},${lng}&z=${z}&t=k&hl=pt-BR&output=embed`;
@@ -251,12 +257,13 @@ function mkLayer(lat, lng, z){
   const f = document.createElement('iframe'); f.src = url(lat, lng, z); f.title = 'Mapa de satélite do Google'; f.tabIndex = -1; f.setAttribute('referrerpolicy','no-referrer-when-downgrade');
   d.appendChild(f); stage.appendChild(d);
   d.ready = new Promise(r => { f.onload = () => setTimeout(r, 350); setTimeout(r, 4000); });
+  d.ready.then(() => d.classList.add('ok'));
   return d;
 }
 function pinXY(p){ const {w, h} = box(), a = merc(p.lat, p.lng, Z0), c = merc(C.lat, C.lng, Z0); return [w / 2 + a[0] - c[0], h / 2 + a[1] - c[1]]; }
 function buildIntro(){
   const z = innerWidth >= 980 && innerHeight >= 640 ? 12 : 11;
-  C.lat = z === 11 ? 25.168 : 25.152;
+  C.lat = z === 11 ? 25.168 : 25.168; C.lng = z === 11 ? 55.247 : 55.228;
   if (z !== Z0){ Z0 = z; if (intro) intro.remove(); intro = mkLayer(C.lat, C.lng, Z0); stage.prepend(intro); }
   pinsEl.innerHTML = P.map((p, i) => { const [x, y] = pinXY(p); return `<button type="button" class="pin ${p.side}${p.star ? ' star' : ''}" data-i="${i}" style="left:${x}px;top:${y - TOP}px" aria-label="Voar até ${p.name}"><span class="dot"></span><span class="tag"><b>${p.short}</b><i>${p.star ? 'A cobertura do Neymar' : p.area}</i></span></button>`; }).join('');
 }
@@ -273,17 +280,24 @@ async function step(A, Bl, fromA, toA, fromB, toB, dur){
   await a; A.style.visibility = 'hidden';
 }
 async function fly(p){
-  busy = true; cur = p; history.replaceState(null, '', '#' + p.id);
+  busy = true; cur = p; history.replaceState(null, '', location.search + '#' + p.id);
   document.body.classList.add('fly');
   const zs = [Z0 + 2, Z0 + 4, Z0 + 6];
   layers = zs.map(z => { const d = mkLayer(p.lat, p.lng, z); d.style.opacity = 0; return d; });
   chip.textContent = 'Voando até ' + p.area; chip.style.opacity = 1;
   await Promise.all(layers.map(l => l.ready));
   chip.style.opacity = 0;
-  const {w, h} = box(), [bx, by] = pinXY(p), cx = w / 2, cy = h / 2;
-  if (reduce){ layers.forEach(l => l.style.visibility = 'hidden'); const last = layers[2]; last.style.visibility = ''; last.style.opacity = 1; intro.style.visibility = 'hidden'; }
-  else {
+  const {w, h} = box(), [bx, by] = pinXY(p), cx = w / 2, cy = h / 2, wide = innerWidth >= 900;
+  const fx = wide ? (innerWidth + 468) / 2 : cx, fy = wide ? cy : innerHeight * .27 + TOP;
+  const off = `translate(${fx - cx}px,${fy - cy}px)`;
+  marker.style.left = fx + 'px'; marker.style.top = (fy - TOP) + 'px';
+  if (reduce){
+    stage.style.transform = off;
+    for (const l of layers){ await anim(l, [{opacity: 0}, {opacity: 1}], {duration: 600}); }
+    intro.style.visibility = 'hidden'; layers[0].style.visibility = layers[1].style.visibility = 'hidden';
+  } else {
     intro.style.transformOrigin = `${bx}px ${by}px`;
+    anim(stage, [{transform: 'translate(0px,0px)'}, {transform: off}], {duration: 1900, easing: 'cubic-bezier(.55,0,.25,1)'});
     await step(intro, layers[0], 'translate(0px,0px) scale(1)', `translate(${cx - bx}px,${cy - by}px) scale(4)`, `translate(${bx - cx}px,${by - cy}px) scale(.25)`, 'translate(0px,0px) scale(1)', 1900);
     await step(layers[0], layers[1], 'scale(1)', 'scale(4)', 'scale(.25)', 'scale(1)', 1700);
     await step(layers[1], layers[2], 'scale(1)', 'scale(4)', 'scale(.25)', 'scale(1)', 1700);
@@ -294,9 +308,9 @@ async function fly(p){
 }
 function showSheet(p){
   sheet.innerHTML = `<div class="ey">${p.area} · ${p.dev}</div><h2>${p.name}</h2><p>${p.pitch}</p>`
-    + (p.star ? `<div class="ney">${NEY}<small>${NEYSRC}</small></div>` : '')
-    + `<div class="facts"><div><b>A partir de</b><span>${p.from} · ${p.usd}</span></div><div><b>Plantas</b><span>${p.beds}</span></div><div><b>Entrega prevista</b><span>${p.hand}</span></div></div>`
-    + `<div class="acts"><button type="button" class="btn" id="enter">${p.star ? 'Entrar no prédio do Neymar' : 'Entrar no projeto'}</button><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lng}" target="_blank" rel="noopener">Ver no Google Maps</a></div>`;
+    + (p.star ? `<div class="ney">${NEYS}<small>${NEYSRC}</small></div>` : '')
+    + `<div class="price">A partir de <b>${p.from}</b> · ${p.usd}</div><div class="meta">${p.beds} · Entrega prevista ${p.hand}</div>`
+    + `<div class="acts"><button type="button" class="btn" id="enter">${p.star ? 'Entrar no prédio do Neymar' : 'Entrar no projeto'}</button><a class="lnk" href="https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lng}" target="_blank" rel="noopener">Ver no Google Maps ↗</a></div>`;
   requestAnimationFrame(() => sheet.classList.add('on'));
   $('enter').onclick = openTour;
 }
@@ -306,9 +320,10 @@ function home(){
   layers.forEach(l => l.animate([{opacity: 1}, {opacity: 0}], {duration: 600, fill: 'forwards'}).finished.then(() => l.remove()));
   layers = [];
   intro.getAnimations().forEach(a => a.cancel()); intro.style.visibility = '';
+  stage.getAnimations().forEach(a => a.cancel()); stage.style.transform = '';
   intro.animate([{opacity: 0}, {opacity: 1}], {duration: 700});
   document.body.classList.remove('fly'); cur = null;
-  history.replaceState(null, '', location.pathname);
+  history.replaceState(null, '', location.pathname + location.search);
 }
 back.onclick = home;
 
