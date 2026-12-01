@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'reels-src/*/voice/*.wav'
+      - 'tools/stt/**'
   workflow_dispatch:
 
 permissions:
@@ -23,7 +24,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Instalar Whisper
-        run: pip install -q faster-whisper==1.1.0
+        run: pip install -q faster-whisper==1.1.0 requests
       - name: Transcrever
         run: python tools/stt/stt.py
       - name: Salvar no repositório

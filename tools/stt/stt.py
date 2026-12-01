@@ -1,4 +1,4 @@
-"""Transcreve as falas do Paulo (reels-src/<projeto>/voice/*.wav) com tempo por palavra."""
+"""v2. Transcreve as falas do Paulo (reels-src/<projeto>/voice/*.wav) com tempo por palavra."""
 import glob
 import json
 import os
