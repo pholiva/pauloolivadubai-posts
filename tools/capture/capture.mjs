@@ -25,6 +25,7 @@ for (const [i, u] of job.images.entries()) {
 
 const browser = await puppeteer.launch({
   headless: true,
+  protocolTimeout: 900000,
   args: ['--no-sandbox', '--disable-dev-shm-usage', '--hide-scrollbars', '--autoplay-policy=no-user-gesture-required'],
 });
 const page = await browser.newPage();
@@ -58,7 +59,7 @@ await sleep(1200);
 await client.send('Animation.setPlaybackRate', { playbackRate: RATE });
 const tClick = Date.now() / 1000;
 await page.click(`.pin[data-i="${job.index}"]`);
-await page.waitForFunction(() => document.querySelector('.marker.on'), { timeout: 600000, polling: 100 });
+for (let k = 0; k < 2400 && !(await page.$('.marker.on')); k++) await sleep(250);
 const tLand = Date.now() / 1000;
 await sleep(job.tail ?? 40000);
 stop = true;
@@ -89,4 +90,4 @@ fs.writeFileSync(path.join(out, 'events.json'), JSON.stringify({
 fs.rmSync(framesDir, { recursive: true, force: true });
 fs.rmSync(path.join(out, 'list.txt'));
 fs.writeFileSync(path.join(out, 'done.txt'), new Date().toISOString());
-console.log('ok', ts.length, 'quadros');
+console.log('ok', ts.length, 'quadros', ((tLand - tClick)).toFixed(1), 's ate pousar');
