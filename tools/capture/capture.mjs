@@ -12,7 +12,7 @@ const framesDir = path.join(out, 'frames');
 fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(framesDir, { recursive: true });
 fs.mkdirSync(path.join(out, 'img'), { recursive: true });
-const RATE = job.rate ?? 0.25;
+const RATE = job.rate ?? 0.05;
 const DSF = 1080 / 405;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -42,22 +42,27 @@ const pin = await page.$eval(`.pin[data-i="${job.index}"] .dot`, el => {
 
 const client = await page.createCDPSession();
 await client.send('Animation.enable');
+// Captura quadro a quadro em alta resolução com as animações em câmera lenta.
 const ts = [];
-client.on('Page.screencastFrame', async ({ data, metadata, sessionId }) => {
-  fs.writeFileSync(path.join(framesDir, `${String(ts.length).padStart(5, '0')}.jpg`), Buffer.from(data, 'base64'));
-  ts.push(metadata.timestamp);
-  try { await client.send('Page.screencastFrameAck', { sessionId }); } catch {}
-});
-await client.send('Page.startScreencast', { format: 'jpeg', quality: 94, maxWidth: 1080, maxHeight: 1920, everyNthFrame: 1 });
-await sleep(1500);
+let stop = false;
+const grab = (async () => {
+  while (!stop) {
+    const a = Date.now() / 1000;
+    const buf = await page.screenshot({ type: 'jpeg', quality: 93, optimizeForSpeed: true });
+    const b = Date.now() / 1000;
+    fs.writeFileSync(path.join(framesDir, `${String(ts.length).padStart(5, '0')}.jpg`), buf);
+    ts.push((a + b) / 2);
+  }
+})();
+await sleep(1200);
 await client.send('Animation.setPlaybackRate', { playbackRate: RATE });
 const tClick = Date.now() / 1000;
 await page.click(`.pin[data-i="${job.index}"]`);
-await page.waitForFunction(() => document.querySelector('.marker.on'), { timeout: 180000, polling: 50 });
+await page.waitForFunction(() => document.querySelector('.marker.on'), { timeout: 600000, polling: 100 });
 const tLand = Date.now() / 1000;
-await sleep(job.tail ?? 5000);
-await client.send('Page.stopScreencast');
-await sleep(300);
+await sleep(job.tail ?? 40000);
+stop = true;
+await grab;
 await client.send('Animation.setPlaybackRate', { playbackRate: 1 });
 await sleep(1500);
 await page.screenshot({ path: path.join(out, 'landing.png') });
@@ -67,7 +72,7 @@ if (ts.length < 10) throw new Error(`poucos quadros: ${ts.length}`);
 const t0 = ts[0];
 const lines = [];
 for (let i = 0; i < ts.length; i++) {
-  const d = i + 1 < ts.length ? (ts[i + 1] - ts[i]) * RATE : 0.5;
+  const d = i + 1 < ts.length ? (ts[i + 1] - ts[i]) * RATE : 0.3;
   lines.push(`file 'frames/${String(i).padStart(5, '0')}.jpg'`, `duration ${Math.max(d, 0.001).toFixed(4)}`);
 }
 lines.push(`file 'frames/${String(ts.length - 1).padStart(5, '0')}.jpg'`);
