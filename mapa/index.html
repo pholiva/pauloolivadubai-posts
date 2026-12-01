@@ -274,37 +274,38 @@ addEventListener('click', e => { const t = e.target.closest('[data-i]'); if (t &
 function anim(el, kf, o){ return el.animate(kf, Object.assign({fill: 'forwards'}, o)).finished; }
 async function step(A, Bl, fromA, toA, fromB, toB, dur){
   const e = 'cubic-bezier(.55,0,.25,1)';
-  Bl.style.transformOrigin = '50% 50%';
   const a = anim(A, [{transform: fromA}, {transform: toA}], {duration: dur, easing: e});
   anim(Bl, [{transform: fromB}, {transform: toB}], {duration: dur, easing: e});
   anim(Bl, [{opacity: 0}, {opacity: 0, offset: .4}, {opacity: 1}], {duration: dur, easing: 'linear'});
   await a; A.style.visibility = 'hidden';
 }
+function shifted(p, z, dx, dy){
+  const s = 256 * 2 ** z, [X, Y] = merc(p.lat, p.lng, z), x = X - dx, y = Y - dy;
+  return [Math.atan(Math.sinh(Math.PI * (1 - 2 * y / s))) * 180 / Math.PI, x / s * 360 - 180];
+}
 async function fly(p){
   busy = true; cur = p; history.replaceState(null, '', location.search + '#' + p.id);
   document.body.classList.add('fly');
-  const zs = [Z0 + 2, Z0 + 4, Z0 + 6];
-  layers = zs.map(z => { const d = mkLayer(p.lat, p.lng, z); d.style.opacity = 0; return d; });
+  const {w, h} = box(), [bx, by] = pinXY(p), cx = w / 2, cy = h / 2, wide = innerWidth >= 900;
+  const fx = wide ? (innerWidth + 468) / 2 : cx, fy = wide ? cy : innerHeight * .27 + TOP;
+  layers = [Z0 + 2, Z0 + 4, Z0 + 6].map(z => {
+    const [la, ln] = shifted(p, z, fx - cx, fy - cy), d = mkLayer(la, ln, z);
+    d.style.opacity = 0; d.style.transformOrigin = `${fx}px ${fy}px`; return d;
+  });
+  marker.style.left = fx + 'px'; marker.style.top = (fy - TOP) + 'px';
   chip.textContent = 'Voando até ' + p.area; chip.style.opacity = 1;
   await Promise.all(layers.map(l => l.ready));
   chip.style.opacity = 0;
-  const {w, h} = box(), [bx, by] = pinXY(p), cx = w / 2, cy = h / 2, wide = innerWidth >= 900;
-  const fx = wide ? (innerWidth + 468) / 2 : cx, fy = wide ? cy : innerHeight * .27 + TOP;
-  const off = `translate(${fx - cx}px,${fy - cy}px)`;
-  marker.style.left = fx + 'px'; marker.style.top = (fy - TOP) + 'px';
   if (reduce){
-    stage.style.transform = off;
     for (const l of layers){ await anim(l, [{opacity: 0}, {opacity: 1}], {duration: 600}); }
     intro.style.visibility = 'hidden'; layers[0].style.visibility = layers[1].style.visibility = 'hidden';
   } else {
     intro.style.transformOrigin = `${bx}px ${by}px`;
-    await step(intro, layers[0], 'translate(0px,0px) scale(1)', `translate(${cx - bx}px,${cy - by}px) scale(4)`, `translate(${bx - cx}px,${by - cy}px) scale(.25)`, 'translate(0px,0px) scale(1)', 1900);
+    await step(intro, layers[0], 'translate(0px,0px) scale(1)', `translate(${fx - bx}px,${fy - by}px) scale(4)`, `translate(${bx - fx}px,${by - fy}px) scale(.25)`, 'translate(0px,0px) scale(1)', 2000);
     await step(layers[0], layers[1], 'scale(1)', 'scale(4)', 'scale(.25)', 'scale(1)', 1700);
     await step(layers[1], layers[2], 'scale(1)', 'scale(4)', 'scale(.25)', 'scale(1)', 1700);
   }
-  showSheet(p); back.classList.add('on');
-  if (!reduce) await anim(stage, [{transform: 'translate(0px,0px)'}, {transform: off}], {duration: 900, easing: 'cubic-bezier(.2,.8,.2,1)'});
-  marker.classList.add('on'); busy = false;
+  showSheet(p); back.classList.add('on'); marker.classList.add('on'); busy = false;
   p.imgs.forEach(i => { const im = new Image(); im.src = i[0]; });
 }
 function showSheet(p){
@@ -321,7 +322,6 @@ function home(){
   layers.forEach(l => l.animate([{opacity: 1}, {opacity: 0}], {duration: 600, fill: 'forwards'}).finished.then(() => l.remove()));
   layers = [];
   intro.getAnimations().forEach(a => a.cancel()); intro.style.visibility = '';
-  stage.getAnimations().forEach(a => a.cancel()); stage.style.transform = '';
   intro.animate([{opacity: 0}, {opacity: 1}], {duration: 700});
   document.body.classList.remove('fly'); cur = null;
   history.replaceState(null, '', location.pathname + location.search);
