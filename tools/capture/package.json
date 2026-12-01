@@ -1,0 +1,8 @@
+{
+  "name": "capture",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "puppeteer": "23.10.4"
+  }
+}

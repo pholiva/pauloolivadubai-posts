@@ -1,0 +1,45 @@
+name: Gravar voo do mapa
+
+on:
+  push:
+    paths:
+      - 'reels-src/*/job.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: capture
+  cancel-in-progress: false
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Instalar Puppeteer
+        run: npm install --prefix tools/capture --no-audit --no-fund
+      - name: Fontes
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji >/dev/null
+      - name: Gravar
+        run: |
+          for j in reels-src/*/job.json; do
+            d=$(dirname "$j")
+            if [ ! -f "$d/out/done.txt" ] || [ "$j" -nt "$d/out/done.txt" ]; then
+              echo "Gravando $d"
+              node tools/capture/capture.mjs "$d"
+            fi
+          done
+      - name: Salvar no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reels-src
+          git commit -m "Gravação do voo [skip ci]" || exit 0
+          git pull --rebase
+          git push
