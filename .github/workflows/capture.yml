@@ -25,14 +25,14 @@ jobs:
       - name: Instalar Puppeteer
         run: npm install --prefix tools/capture --no-audit --no-fund
       - name: Fontes
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji >/dev/null
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg xvfb fonts-noto-color-emoji >/dev/null
       - name: Gravar
         run: |
           for j in reels-src/*/job.json; do
             d=$(dirname "$j")
             if [ ! -f "$d/out/done.txt" ] || [ "$j" -nt "$d/out/done.txt" ]; then
               echo "Gravando $d"
-              node tools/capture/capture.mjs "$d"
+              HEADFUL=1 xvfb-run -a -s "-screen 0 1400x2400x24" node tools/capture/capture.mjs "$d"
             fi
           done
       - name: Salvar no repositório

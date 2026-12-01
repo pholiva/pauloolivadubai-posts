@@ -1,8 +1,8 @@
 {
  "project": "bugatti",
  "index": 0,
- "rate": 0.05,
- "url": "https://pholiva.github.io/pauloolivadubai-posts/mapa/?motion=1",
+ "rate": 0.25,
+ "url": "https://pholiva.github.io/pauloolivadubai-posts/mapa/?motion=1&rec=1",
  "images": [
   "https://reelly-backend.s3.amazonaws.com/vault/ZZLvFZFt/PAe8EUfCGjEmU21sEvfnQL6TPlo/jqE6UQ/BUGATTI%20RESIDENCES%20BY%20BINGHATTI%20_C8.jpg",
   "https://reelly-backend.s3.amazonaws.com/vault/ZZLvFZFt/bE51gYZl7dQDqHk-ulDhMrJareY/iN7DjQ/BUGATTI%20RESIDENCES%20BY%20BINGHATTI%20%20C1.jpg",
@@ -23,6 +23,6 @@
   "https://reelly-backend.s3.amazonaws.com/vault/ZZLvFZFt/EPWPZl14aK6NlVUbxvaNR0z_dZY/I6uNoQ/BUGATTI%20RESIDENCES%20BY%20BINGHATTI%20Living%20room.jpg"
  ],
  "settle": 9000,
- "tail": 40000,
- "v": 3
+ "tail": 8000,
+ "v": 5
 }

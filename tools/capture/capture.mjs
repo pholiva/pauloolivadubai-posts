@@ -12,7 +12,7 @@ const framesDir = path.join(out, 'frames');
 fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(framesDir, { recursive: true });
 fs.mkdirSync(path.join(out, 'img'), { recursive: true });
-const RATE = job.rate ?? 0.05;
+const RATE = job.rate ?? 0.25;
 const DSF = 1080 / 405;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -24,9 +24,12 @@ for (const [i, u] of job.images.entries()) {
 }
 
 const browser = await puppeteer.launch({
-  headless: true,
+  headless: process.env.HEADFUL ? false : true,
   protocolTimeout: 900000,
-  args: ['--no-sandbox', '--disable-dev-shm-usage', '--hide-scrollbars', '--autoplay-policy=no-user-gesture-required'],
+  defaultViewport: null,
+  args: ['--no-sandbox', '--disable-dev-shm-usage', '--hide-scrollbars', '--autoplay-policy=no-user-gesture-required',
+    '--disable-background-timer-throttling', '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows',
+    '--window-size=500,900', '--force-device-scale-factor=2.6666667'],
 });
 const page = await browser.newPage();
 await page.setViewport({ width: 405, height: 720, deviceScaleFactor: DSF, isMobile: true, hasTouch: true });
@@ -43,31 +46,30 @@ const pin = await page.$eval(`.pin[data-i="${job.index}"] .dot`, el => {
 
 const client = await page.createCDPSession();
 await client.send('Animation.enable');
-// Captura quadro a quadro em alta resolução com as animações em câmera lenta.
 const ts = [];
-let stop = false;
-const grab = (async () => {
-  while (!stop) {
-    const a = Date.now() / 1000;
-    const buf = await page.screenshot({ type: 'jpeg', quality: 93, optimizeForSpeed: true });
-    const b = Date.now() / 1000;
-    fs.writeFileSync(path.join(framesDir, `${String(ts.length).padStart(5, '0')}.jpg`), buf);
-    ts.push((a + b) / 2);
-  }
-})();
+const sizes = new Set();
+client.on('Page.screencastFrame', async ({ data, metadata, sessionId }) => {
+  const n = ts.length;
+  ts.push(metadata.timestamp);
+  sizes.add(`${metadata.deviceWidth}x${metadata.deviceHeight}`);
+  fs.writeFileSync(path.join(framesDir, `${String(n).padStart(5, '0')}.jpg`), Buffer.from(data, 'base64'));
+  try { await client.send('Page.screencastFrameAck', { sessionId }); } catch {}
+});
+await client.send('Page.startScreencast', { format: 'jpeg', quality: 93, maxWidth: 1080, maxHeight: 1920, everyNthFrame: 1 });
 await sleep(1200);
 await client.send('Animation.setPlaybackRate', { playbackRate: RATE });
 const tClick = Date.now() / 1000;
 await page.click(`.pin[data-i="${job.index}"]`);
 for (let k = 0; k < 2400 && !(await page.$('.marker.on')); k++) await sleep(250);
 const tLand = Date.now() / 1000;
-await sleep(job.tail ?? 40000);
-stop = true;
-await grab;
+await sleep(job.tail ?? 8000);
+await client.send('Page.stopScreencast');
+await sleep(300);
 await client.send('Animation.setPlaybackRate', { playbackRate: 1 });
 await sleep(1500);
 await page.screenshot({ path: path.join(out, 'landing.png') });
 await browser.close();
+console.log('tamanhos', [...sizes].join(','));
 
 if (ts.length < 10) throw new Error(`poucos quadros: ${ts.length}`);
 const t0 = ts[0];
