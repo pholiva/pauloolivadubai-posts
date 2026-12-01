@@ -1,0 +1,186 @@
+{
+ "out": "/home/claude/work/bugatti/out",
+ "final": "/home/claude/work/bugatti/reel_bugatti.mp4",
+ "takes": [
+  {
+   "file": "/home/claude/work/voz/parte1.m4a",
+   "words": "/home/claude/work/bugatti/parte1.json"
+  },
+  {
+   "file": "/home/claude/work/voz/parte2.m4a",
+   "words": "/home/claude/work/bugatti/parte2.json"
+  },
+  {
+   "file": "/home/claude/work/voz/parte3.m4a",
+   "words": "/home/claude/work/bugatti/parte3.json"
+  },
+  {
+   "file": "/home/claude/work/voz/parte4.m4a",
+   "words": "/home/claude/work/bugatti/parte4.json"
+  }
+ ],
+ "flight": "/home/claude/pauloolivadubai-posts/reels-src/bugatti/out/flight.mp4",
+ "flight_events": "/home/claude/pauloolivadubai-posts/reels-src/bugatti/out/events.json",
+ "sections": [
+  [
+   {
+    "img": "/home/claude/pauloolivadubai-posts/reels-src/bugatti/out/img/07.jpg",
+    "z": [
+     1.0,
+     1.1
+    ],
+    "c0": [
+     0.45,
+     0.55
+    ],
+    "c1": [
+     0.5,
+     0.47
+    ]
+   },
+   {
+    "img": "/home/claude/pauloolivadubai-posts/reels-src/bugatti/out/img/02.jpg",
+    "at_word": "vem",
+    "z": [
+     1.12,
+     1.0
+    ],
+    "c0": [
+     0.5,
+     0.45
+    ],
+    "c1": [
+     0.5,
+     0.55
+    ]
+   }
+  ],
+  [],
+  [
+   {
+    "img": "/home/claude/pauloolivadubai-posts/reels-src/bugatti/out/img/01.jpg",
+    "z": [
+     1.0,
+     1.12
+    ],
+    "c0": [
+     0.5,
+     0.56
+    ],
+    "c1": [
+     0.5,
+     0.44
+    ]
+   },
+   {
+    "img": "/home/claude/pauloolivadubai-posts/reels-src/bugatti/out/img/04.jpg",
+    "at_word": "piscina",
+    "z": [
+     1.12,
+     1.0
+    ]
+   },
+   {
+    "img": "/home/claude/pauloolivadubai-posts/reels-src/bugatti/out/img/09.jpg",
+    "at_word": "elevador",
+    "z": [
+     1.0,
+     1.08
+    ],
+    "c0": [
+     0.38,
+     0.5
+    ],
+    "c1": [
+     0.6,
+     0.5
+    ]
+   },
+   {
+    "img": "/home/claude/pauloolivadubai-posts/reels-src/bugatti/out/img/11.jpg",
+    "at_word": "dentro",
+    "z": [
+     1.0,
+     1.1
+    ],
+    "c1": [
+     0.56,
+     0.5
+    ]
+   }
+  ],
+  [
+   {
+    "img": "/home/claude/pauloolivadubai-posts/reels-src/bugatti/out/img/16.jpg",
+    "z": [
+     1.0,
+     1.1
+    ],
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.55,
+     0.5
+    ]
+   },
+   {
+    "img": "/home/claude/pauloolivadubai-posts/reels-src/bugatti/out/img/12.jpg",
+    "at_word": "milhões",
+    "z": [
+     1.08,
+     1.0
+    ]
+   },
+   {
+    "img": "/home/claude/pauloolivadubai-posts/reels-src/bugatti/out/img/08.jpg",
+    "at_word": "comenta",
+    "z": [
+     1.1,
+     1.0
+    ]
+   }
+  ]
+ ],
+ "hook": {
+  "eyebrow": "Business Bay · Dubai",
+  "lines": [
+   [
+    [
+     "A cobertura do ",
+     false
+    ]
+   ],
+   [
+    [
+     "Neymar",
+     true
+    ],
+    [
+     " em Dubai",
+     false
+    ]
+   ]
+  ]
+ },
+ "label": {
+  "eyebrow": "Business Bay",
+  "line": [
+   [
+    "Bugatti ",
+    false
+   ],
+   [
+    "Residences",
+    true
+   ]
+  ]
+ },
+ "cta": "Comenta BUGATTI",
+ "cta_word": "comenta",
+ "highlight": [
+  "neymar",
+  "bugatti"
+ ]
+}
