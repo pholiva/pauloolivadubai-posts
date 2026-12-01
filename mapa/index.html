@@ -129,6 +129,7 @@ em{font-style:italic;color:var(--tan)}
 @media(max-width:600px){
   .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
   .facts div:first-child{grid-column:1/-1}
+  .btn{letter-spacing:.14em;padding:0 16px}
 }
 @media(prefers-reduced-motion:reduce){html:not(.motion) *{animation:none!important;transition:none!important}html:not(.motion) .sig{clip-path:none}}
 body.fly .intro{opacity:0;pointer-events:none}
@@ -142,7 +143,7 @@ body.fly .intro *{pointer-events:none}
 <section class="intro" id="intro" aria-label="Mapa de Dubai">
   <div class="head">
     <div class="ey">Paulo Oliva · Imóveis de luxo em Dubai</div>
-    <h1>O Neymar escolheu <em>a dele.</em> Qual vai ser <em>a sua?</em></h1>
+    <h1>O Neymar escolheu <em>a&nbsp;dele.</em> Qual vai ser <em>a&nbsp;sua?</em></h1>
     <p>Cinco endereços de luxo em Dubai. Toque num pino e voe até lá.</p>
   </div>
   <div class="pins" id="pins"></div>
@@ -297,13 +298,13 @@ async function fly(p){
     intro.style.visibility = 'hidden'; layers[0].style.visibility = layers[1].style.visibility = 'hidden';
   } else {
     intro.style.transformOrigin = `${bx}px ${by}px`;
-    anim(stage, [{transform: 'translate(0px,0px)'}, {transform: off}], {duration: 1900, easing: 'cubic-bezier(.55,0,.25,1)'});
     await step(intro, layers[0], 'translate(0px,0px) scale(1)', `translate(${cx - bx}px,${cy - by}px) scale(4)`, `translate(${bx - cx}px,${by - cy}px) scale(.25)`, 'translate(0px,0px) scale(1)', 1900);
     await step(layers[0], layers[1], 'scale(1)', 'scale(4)', 'scale(.25)', 'scale(1)', 1700);
     await step(layers[1], layers[2], 'scale(1)', 'scale(4)', 'scale(.25)', 'scale(1)', 1700);
   }
-  marker.classList.add('on'); back.classList.add('on');
-  showSheet(p); busy = false;
+  showSheet(p); back.classList.add('on');
+  if (!reduce) await anim(stage, [{transform: 'translate(0px,0px)'}, {transform: off}], {duration: 900, easing: 'cubic-bezier(.2,.8,.2,1)'});
+  marker.classList.add('on'); busy = false;
   p.imgs.forEach(i => { const im = new Image(); im.src = i[0]; });
 }
 function showSheet(p){
@@ -350,7 +351,7 @@ function closeAll(){ clearTimeout(timer); tour.classList.remove('on'); fin.class
 function openFinal(){
   const p = cur; clearTimeout(timer);
   fin.innerHTML = `<img class="bg" src="${p.imgs[0][0]}" alt=""><div class="fin"><div class="ey">${p.name} · ${p.area}</div>`
-    + (p.star ? `<h2>O Neymar já escolheu <em>a dele.</em> E você?</h2><div class="ney">${NEY}<small>${NEYSRC}</small></div>`
+    + (p.star ? `<h2>O Neymar já escolheu <em>a&nbsp;dele.</em> E&nbsp;você?</h2><div class="ney">${NEY}<small>${NEYSRC}</small></div>`
               : `<h2>É essa a <em>sua</em> casa?</h2>`)
     + `<div class="facts"><div><b>A partir de</b><span>${p.from} · ${p.usd}</span></div><div><b>Entrega prevista</b><span>${p.hand}</span></div><div><b>Pagamento</b><span>${p.pay}</span></div></div>`
     + `<div class="acts"><a class="btn" href="${DM}" target="_blank" rel="noopener">${p.star ? 'Quero conhecer o prédio do Neymar' : 'Agendar visita privada'}</a><button type="button" class="btn ghost" id="again">Ver outros endereços</button></div>`
