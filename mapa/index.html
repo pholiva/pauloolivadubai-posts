@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dubai de cima | Paulo Oliva</title>
+<meta name="description" content="Cinco endereços de luxo em Dubai, do alto do mapa até dentro de casa. Inclui o prédio onde o Neymar comprou a cobertura.">
+<meta property="og:title" content="O Neymar escolheu a dele em Dubai. Qual vai ser a sua?">
+<meta property="og:description" content="Voe pelo mapa de Dubai e entre em cinco endereços de luxo. Com Paulo Oliva.">
+<meta property="og:image" content="https://reelly-backend.s3.amazonaws.com/vault/ZZLvFZFt/PAe8EUfCGjEmU21sEvfnQL6TPlo/jqE6UQ/BUGATTI%20RESIDENCES%20BY%20BINGHATTI%20_C8.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0a09">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@400;500&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<style>
+/* VOICE: editorial de luxo, poucas palavras, muito ar. IDEA: um voo de helicóptero sobre Dubai que termina dentro de casa.
+   PICTURE: o satélite do Google ocupa a tela toda, pinos dourados, depois os renders em tela cheia.
+   COLOUR and TYPE: preto, marfim e caramelo da marca Paulo Oliva; Cormorant Garamond romano + itálico, Jost em caixa alta espaçada, assinatura manuscrita.
+   LAYOUT: mapa sempre de fundo; título no topo, endereços embaixo; no desktop o painel do projeto fica à esquerda. */
+:root{--bk:#0b0a09;--ink:#f4efe6;--tan:#c8a97e;--mut:rgba(244,239,230,.72);--line:rgba(244,239,230,.18);--top:56px}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--bk);color:var(--ink);overflow:hidden}
+body{font:16px/1.5 "Jost",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+a{color:inherit}
+.ey{font:500 11px/1.4 "Jost",sans-serif;letter-spacing:.26em;text-transform:uppercase;color:var(--tan)}
+.serif{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400}
+em{font-style:italic;color:var(--tan)}
+:focus-visible{outline:2px solid var(--tan);outline-offset:3px}
+
+/* mapa */
+.stage{position:fixed;inset:0;overflow:hidden;background:#101820}
+.layer{position:absolute;left:0;right:0;top:calc(-1*var(--top));bottom:0;will-change:transform,opacity;transform-origin:50% 50%}
+.layer iframe{display:block;width:100%;height:100%;border:0;pointer-events:none;background:#101820}
+.shade{position:fixed;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(11,10,9,.88) 0,rgba(11,10,9,.35) 34%,rgba(11,10,9,0) 52%,rgba(11,10,9,.25) 66%,rgba(11,10,9,.78) 100%);transition:opacity .8s}
+
+/* abertura */
+.intro{position:fixed;inset:0;pointer-events:none;transition:opacity .7s}
+.head{position:absolute;left:0;right:0;top:0;padding:max(22px,env(safe-area-inset-top)) max(5vw,20px) 0;pointer-events:none}
+.head h1{margin:10px 0 8px;font:400 clamp(34px,6.4vw,58px)/1.02 "Cormorant Garamond",serif;text-wrap:balance;max-width:17ch}
+.head p{margin:0;color:var(--mut);font-size:15px;max-width:34ch}
+.pins{position:absolute;inset:0}
+.pin{position:absolute;pointer-events:auto;display:flex;align-items:center;gap:8px;transform:translate(-7px,-50%);min-height:44px;padding:0 4px}
+.pin.l{flex-direction:row-reverse;transform:translate(calc(-100% + 7px),-50%)}
+.dot{flex:none;width:14px;height:14px;border-radius:50%;background:var(--tan);box-shadow:0 0 0 3px rgba(11,10,9,.55),0 0 0 6px rgba(200,169,126,.35)}
+.star .dot{width:18px;height:18px;background:#e7c98f;animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 3px rgba(11,10,9,.55),0 0 0 4px rgba(231,201,143,.6)}70%{box-shadow:0 0 0 3px rgba(11,10,9,.55),0 0 0 18px rgba(231,201,143,0)}100%{box-shadow:0 0 0 3px rgba(11,10,9,.55),0 0 0 4px rgba(231,201,143,0)}}
+.tag{background:rgba(11,10,9,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid var(--line);padding:5px 10px 6px;text-align:left;white-space:nowrap}
+.pin.l .tag{text-align:right}
+.tag b{display:block;font:500 10px/1.3 "Jost",sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.tag i{display:block;font:italic 14px/1.2 "Cormorant Garamond",serif;color:var(--tan)}
+.pin:hover .tag,.pin:focus-visible .tag{border-color:var(--tan)}
+.cards{position:absolute;left:0;right:0;bottom:calc(30px + env(safe-area-inset-bottom));display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(5vw,20px);pointer-events:auto;scrollbar-width:none}
+.cards::-webkit-scrollbar{display:none}
+.card{flex:0 0 236px;scroll-snap-align:start;display:flex;gap:10px;align-items:center;text-align:left;background:rgba(11,10,9,.82);border:1px solid var(--line);padding:8px;min-height:76px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.card:hover{border-color:var(--tan)}
+.card img{width:58px;height:58px;object-fit:cover;flex:none}
+.card b{display:block;font:500 10px/1.3 "Jost",sans-serif;letter-spacing:.18em;text-transform:uppercase}
+.card i{display:block;font:italic 15px/1.2 "Cormorant Garamond",serif;color:var(--tan)}
+.card small{display:block;font-size:12px;color:var(--mut)}
+.badge{display:inline-block;margin-top:3px;font:500 9px/1 "Jost",sans-serif;letter-spacing:.16em;text-transform:uppercase;background:var(--tan);color:var(--bk);padding:4px 6px}
+
+/* voo */
+.chip{position:fixed;left:50%;top:calc(50% + 34px);transform:translateX(-50%);opacity:0;transition:opacity .4s;background:rgba(11,10,9,.8);border:1px solid var(--line);padding:8px 14px;pointer-events:none;white-space:nowrap}
+.marker{position:fixed;left:50%;top:calc(50% - var(--top)/2);width:22px;height:22px;margin:-30px 0 0 -11px;opacity:0;pointer-events:none}
+.marker:before{content:"";position:absolute;inset:0;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--tan);box-shadow:0 6px 18px rgba(0,0,0,.5)}
+.marker:after{content:"";position:absolute;left:7px;top:7px;width:8px;height:8px;border-radius:50%;background:var(--bk)}
+.marker.on{animation:drop .6s cubic-bezier(.3,1.4,.5,1) forwards}
+@keyframes drop{from{opacity:0;transform:translateY(-26px)}to{opacity:1;transform:none}}
+
+/* painel do projeto */
+.sheet{position:fixed;left:0;right:0;bottom:0;max-height:78dvh;overflow:auto;background:linear-gradient(180deg,rgba(11,10,9,.86),rgba(11,10,9,.97));border-top:1px solid var(--line);padding:22px max(5vw,20px) max(22px,env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.sheet.on{transform:none}
+.sheet h2{margin:6px 0 8px;font:400 clamp(32px,5vw,44px)/1.04 "Cormorant Garamond",serif}
+.sheet p{margin:0 0 14px;color:var(--mut);max-width:52ch}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:0 0 16px}
+.facts div{background:var(--bk);padding:10px 10px 11px}
+.facts b{display:block;font:500 9px/1.3 "Jost",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--tan);margin-bottom:3px}
+.facts span{font:400 17px/1.2 "Cormorant Garamond",serif}
+.ney{border-left:2px solid var(--tan);padding:4px 0 4px 12px;margin:0 0 16px;font:italic 18px/1.35 "Cormorant Garamond",serif}
+.ney small{display:block;font:400 11px/1.4 "Jost",sans-serif;color:var(--mut);font-style:normal;margin-top:4px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;background:var(--tan);color:var(--bk);font:500 12px/1 "Jost",sans-serif;letter-spacing:.2em;text-transform:uppercase;text-decoration:none}
+.btn:hover{background:#d8bb92}
+.ghost{background:none;color:var(--ink);border:1px solid var(--line)}
+.ghost:hover{background:rgba(244,239,230,.08);border-color:var(--tan)}
+.back{position:fixed;left:max(5vw,20px);top:max(18px,env(safe-area-inset-top));min-height:44px;padding:0 14px;background:rgba(11,10,9,.78);border:1px solid var(--line);opacity:0;pointer-events:none;transition:opacity .4s}
+.back.on{opacity:1;pointer-events:auto}
+
+/* tour */
+.tour,.final{position:fixed;inset:0;background:var(--bk);opacity:0;pointer-events:none;transition:opacity .7s}
+.tour.on,.final.on{opacity:1;pointer-events:auto}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1s ease;overflow:hidden}
+.slide.on{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.02)}
+.slide.on img{animation:kb 7s ease-out forwards}
+@keyframes kb{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.12) translate(-1.5%,-1%)}}
+.tour:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,10,9,.55) 0,rgba(11,10,9,0) 22%,rgba(11,10,9,0) 58%,rgba(11,10,9,.85) 100%);pointer-events:none}
+.bars{position:absolute;z-index:2;left:max(5vw,16px);right:max(5vw,16px);top:max(14px,env(safe-area-inset-top));display:flex;gap:4px}
+.bars i{flex:1;height:2px;background:rgba(244,239,230,.3);overflow:hidden}
+.bars i b{display:block;height:100%;width:0;background:var(--ink)}
+.cap{position:absolute;z-index:2;left:max(5vw,20px);right:max(5vw,20px);bottom:max(30px,env(safe-area-inset-bottom));pointer-events:none}
+.cap h3{margin:6px 0 0;font:italic 400 clamp(34px,6vw,54px)/1.02 "Cormorant Garamond",serif}
+.tap{position:absolute;inset:0;z-index:1;display:grid;grid-template-columns:1fr 2fr}.tap button{height:100%}
+.x{position:absolute;z-index:3;right:max(5vw,12px);top:max(26px,calc(env(safe-area-inset-top) + 12px));display:flex;gap:8px}
+.x button{min-height:44px;padding:0 14px;background:rgba(11,10,9,.6);border:1px solid var(--line);font:500 11px/1 "Jost",sans-serif;letter-spacing:.2em;text-transform:uppercase}
+
+/* final */
+.final .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.42}
+.final:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,10,9,.3),rgba(11,10,9,.92) 70%);pointer-events:none}
+.fin{position:absolute;z-index:1;left:0;right:0;bottom:0;max-height:100dvh;overflow:auto;padding:28px max(5vw,20px) max(26px,env(safe-area-inset-bottom));max-width:760px}
+.fin h2{margin:8px 0 14px;font:400 clamp(44px,8vw,76px)/.98 "Cormorant Garamond",serif;text-wrap:balance}
+.sig{font:400 clamp(44px,7vw,60px)/1 "Mrs Saint Delafield",cursive;color:var(--tan);margin:18px 0 4px;clip-path:inset(0 100% 0 0)}
+.final.on .sig{animation:write 2.2s .6s ease-out forwards}
+@keyframes write{to{clip-path:inset(0 0 0 0)}}
+.fine{font-size:11px;color:var(--mut);margin:12px 0 0;max-width:62ch}
+
+@media(min-width:900px){
+  .sheet{left:max(4vw,28px);right:auto;bottom:max(4vh,28px);width:440px;max-height:calc(100dvh - 120px);border:1px solid var(--line)}
+  .sheet{transform:translateX(calc(-100% - 60px))}
+  .sheet.on{transform:none}
+  .cards{justify-content:center}
+}
+@media(max-width:600px){
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .facts div:first-child{grid-column:1/-1}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.sig{clip-path:none}}
+body.fly .intro{opacity:0;pointer-events:none}
+body.fly .intro *{pointer-events:none}
+</style>
+</head>
+<body>
+<div class="stage" id="stage" aria-hidden="true"></div>
+<div class="shade" id="shade"></div>
+
+<section class="intro" id="intro" aria-label="Mapa de Dubai">
+  <div class="head">
+    <div class="ey">Paulo Oliva · Imóveis de luxo em Dubai</div>
+    <h1>O Neymar escolheu <em>a dele.</em> Qual vai ser <em>a sua?</em></h1>
+    <p>Cinco endereços de luxo em Dubai. Toque num pino e voe até lá.</p>
+  </div>
+  <div class="pins" id="pins"></div>
+  <nav class="cards" id="cards" aria-label="Endereços"></nav>
+</section>
+
+<div class="chip ey" id="chip" aria-live="polite"></div>
+<div class="marker" id="marker"></div>
+<button class="back ey" id="back" type="button">← Mapa</button>
+<aside class="sheet" id="sheet" aria-live="polite"></aside>
+
+<section class="tour" id="tour" aria-label="Tour pelo projeto">
+  <div id="slides"></div>
+  <div class="bars" id="bars"></div>
+  <div class="tap"><button type="button" id="prev" aria-label="Foto anterior"></button><button type="button" id="next" aria-label="Próxima foto"></button></div>
+  <div class="x"><button type="button" id="skip">Pular</button><button type="button" id="close" aria-label="Fechar tour">✕</button></div>
+  <div class="cap"><div class="ey" id="capSub"></div><h3 id="capTitle"></h3></div>
+</section>
+
+<section class="final" id="final" aria-label="Agendar visita"></section>
+
+<script>
+{
+const B = 'https://reelly-backend.s3.amazonaws.com/vault/ZZLvFZFt/';
+const G = 'BUGATTI%20RESIDENCES%20BY%20BINGHATTI';
+const DM = 'https://ig.me/m/pauloolivadubai';
+const P = [
+  {id:'bugatti', name:'Bugatti Residences', short:'Bugatti', dev:'Binghatti', area:'Business Bay', lat:25.18800, lng:55.26543, side:'l', star:true,
+   from:'AED 19,25 mi', usd:'US$ 5,24 mi', beds:'2 a 5 quartos e penthouses', hand:'2027',
+   pay:'20% na reserva, 50% durante a obra e 30% na entrega',
+   pitch:'A primeira torre residencial da Bugatti no mundo. Fachada em ondas inspirada na Riviera Francesa, praia privativa, spa e piscinas no meio de Business Bay.',
+   thumb:B+'PAe8EUfCGjEmU21sEvfnQL6TPlo/jqE6UQ/'+G+'%20_C8.jpg',
+   imgs:[
+    [B+'sj9TEoBM9JzIMBr-gZtTzArVPdA/qEiRuw/'+G+'%20_C2.jpg','A torre','Business Bay à noite'],
+    [B+'bE51gYZl7dQDqHk-ulDhMrJareY/iN7DjQ/'+G+'%20%20C1.jpg','Fachada em ondas','Inspirada na Riviera Francesa'],
+    [B+'J8FmxYpRRZUychGVe4NnzGr_SAM/Azj0qA/'+G+'%20Valet%20Service.jpg','A chegada','Valet na porta'],
+    [B+'EPWPZl14aK6NlVUbxvaNR0z_dZY/I6uNoQ/'+G+'%20Living%20room.jpg','Sala de estar','Acabamento de alto padrão'],
+    [B+'cSnsyHQ6IQ7wDdXiTxyxKySN6Z8/cnnDzQ/'+G+'%20%20Penthouse.jpg','Penthouse','Coleção de coberturas'],
+    [B+'_G43UxS7fbrJMUUHIZI8q55BqxQ/8Jyigg/'+G+'%20%20Bedroom.jpg','Suíte','Descanso com vista'],
+    [B+'mW5rtID1jfqsPF2Y7EHV84ut6uk/enb_bA/'+G+'%20%20C7%20.jpg','Terraços','Piscinas privativas'],
+    [B+'0QFlSzFumb3GAilqLozUH5xIY5Q/nlygxA/'+G+'%20%20SPA.jpg','Spa','Resort dentro de casa']]},
+  {id:'vela', name:'Vela, Dorchester Collection', short:'Vela', dev:'Omniyat', area:'Business Bay', lat:25.19039, lng:55.28917, side:'r',
+   from:'AED 43,3 mi', usd:'US$ 11,8 mi', beds:'3 e 4 quartos, penthouses e Sky Palace', hand:'2027',
+   pay:'5% na reserva, 55% durante a obra e 40% na entrega',
+   pitch:'Arquitetura da Foster + Partners, interiores da dupla parisiense Gilles & Boissier e serviço Dorchester Collection, de frente pra Marasi Bay e o Burj Khalifa.',
+   thumb:B+'vEssovvWQXSh-APRxYmS0KJQ9ak/EQJ-sw/23.jpg',
+   imgs:[
+    [B+'vEssovvWQXSh-APRxYmS0KJQ9ak/EQJ-sw/23.jpg','A torre','Foster + Partners'],
+    [B+'U4M_mSBp6GEAXiUxa2N0ytYy2x4/BUGVZA/26.jpg','Fachada','Terraços sobre a água'],
+    [B+'VmzORZ8oHzzMqpyxsBs7nEdkHP0/tNpf2A/UvakpOTP.jpeg','Lobby','Hospitalidade Dorchester'],
+    [B+'W61hVUD-NkzdOGPxh9rXII4ANc4/8W3tag/66.jpg','Sala de estar','Interiores Gilles & Boissier'],
+    [B+'aW92y7r3Y5uMl9Ehl6tGj7J8Q84/VDRRvA/ioZ_IAE-.jpeg','Suíte','A cidade aos seus pés'],
+    [B+'YoLQP-NetYZGguWUmqEBCgGxS_M/r-MylA/UTk5Z%20-%20h.jpeg','Jantar','Quando Dubai acende'],
+    [B+'tWpH758ZkVgrT7O1OEuXnwfye5k/ko-jdw/64.jpg','Piscina','Com o skyline de frente']]},
+  {id:'armani', name:'Armani Beach Residences', short:'Armani', dev:'Arada', area:'Palm Jumeirah', lat:25.13831, lng:55.14656, side:'r',
+   from:'AED 23 mi', usd:'US$ 6,26 mi', beds:'2 a 5 quartos, penthouses e suítes presidenciais', hand:'2027',
+   pay:'10% na reserva, 25% em até 12 meses e 65% na entrega',
+   pitch:'Arquitetura de Tadao Ando, interiores Armani/Casa e praia privativa com serviço na Palm Jumeirah.',
+   thumb:B+'9eZTplVTFHjZUkBaBj1Rs4MIFRE/O_tyAw/2.jpg',
+   imgs:[
+    [B+'9eZTplVTFHjZUkBaBj1Rs4MIFRE/O_tyAw/2.jpg','Pé na areia','Palm Jumeirah'],
+    [B+'dwtiQWCXkMoH4sDXZ0jfGPK61rw/3rQFUw/4.jpg','Fachada','Arquitetura de Tadao Ando'],
+    [B+'B3nnD_uGLQjHLfXCLkLMCdtGgZ0/WxgReg/3.jpg','Lobby','Pé-direito duplo'],
+    [B+'kWHWCw86ZTpT7xXHJBjC-o0mQBQ/1P6aBg/23%20%282%29.jpg','Sala de estar','Interiores Armani/Casa'],
+    [B+'6WlghUbDChD8iNX7C1ows9ILpR8/gyD3ew/25%20%282%29.jpg','Jantar','Madeira, pedra e luz natural'],
+    [B+'vR_9BBxAPb6xm_odbNCCTgXlRBM/bzKYVw/31.jpg','Suíte','Vista pro mar'],
+    [B+'SAxrfoS6erYkG3nn8HQ7BZ7b8_k/6lF6MA/0.jpg','Piscina infinita','Deck sobre a praia']]},
+  {id:'lagerfeld', name:'Karl Lagerfeld Villas', short:'Lagerfeld', dev:'Taraf', area:'Meydan', lat:25.13222, lng:55.34346, side:'l',
+   from:'AED 25,6 mi', usd:'US$ 6,97 mi', beds:'Villas de 6 e 7 quartos, mobiliadas', hand:'2027',
+   pay:'10% na reserva, 40% durante a obra e 50% na entrega',
+   pitch:'Villas com a fachada inspirada na sede do Karl Lagerfeld em Paris, entregues mobiliadas e com uma biblioteca em homenagem à coleção de livros do estilista.',
+   thumb:B+'gGPgY8WKWpgwHIVQ5DWrLI4-uao/ij1k7Q/Karl-Lagerfeld-X-Taraf-1.jpeg',
+   imgs:[
+    [B+'gGPgY8WKWpgwHIVQ5DWrLI4-uao/ij1k7Q/Karl-Lagerfeld-X-Taraf-1.jpeg','A villa','Meydan'],
+    [B+'E5rfoo3-qXj3jTr04TBgKGAB8vg/GkcPDA/photo_2024-04-20%2009.15.40.jpeg','Chegada','Fachada inspirada em Paris'],
+    [B+'cSsA1ewoD5fZ1Ke75fMWHRWq_vU/gNdSAw/Karl-Lagerfeld-X-Taraf-2.jpeg','Sala de jantar','Mesa pra receber'],
+    [B+'QSrdjbo9ej7J-NBCcNlllOs9eDg/jqzQ0g/photo_2024-04-20%2009.15.45.jpeg','Sala de estar','Entregue mobiliada'],
+    [B+'ItBpzlUaai00NiJzE4ovISLLEYc/GAZERQ/photo_2024-04-20%2009.15.43.jpeg','A biblioteca','Homenagem aos livros do Karl'],
+    [B+'mb0XbQ8EoC7IQ1Vpiy6_Vlm5rO0/LoZ5Xg/photo_2024-04-20%2009.15.41.jpeg','Suíte','Paleta monocromática'],
+    [B+'k8HFO9ubvcCjprDStbaULHLz4nc/gUL0HQ/photo_2024-04-20%2009.15.38.jpeg','Piscina','O seu jardim']]},
+  {id:'six-senses', name:'Six Senses Residences', short:'Six Senses', dev:'Select Group', area:'Dubai Marina', lat:25.08924, lng:55.15054, side:'r',
+   from:'AED 10,35 mi', usd:'US$ 2,82 mi', beds:'4 e 5 quartos, penthouses e Sky Mansions', hand:'2028',
+   pay:'20% na reserva, 20% em até 12 meses e 60% na entrega',
+   pitch:'A primeira torre só residencial da Six Senses, recorde mundial de altura, com clínica de longevidade, crioterapia e piscina no 109º andar.',
+   thumb:B+'Ym4dk1uhTL6dHBXoxR834TnOrqI/9qmNZA/5.jpeg',
+   imgs:[
+    [B+'Fx7CvfifMSKA4PBO6JByJL5SO-g/xtl9kQ/Sunrise_Palm_View.jpg','Acima das nuvens','Uma torre recorde'],
+    [B+'Ym4dk1uhTL6dHBXoxR834TnOrqI/9qmNZA/5.jpeg','A torre','Dubai Marina'],
+    [B+'kZK9V1yKk9Onu7oGCvd-fdm7F0U/finewQ/Lobby_01.jpg','Lobby','Madeira e bronze'],
+    [B+'usBT2HA-0P_qukpayKhl2rvw5po/YbUiaQ/Tier_6_Living.jpg','Sala de estar','Luz o dia inteiro'],
+    [B+'etmWLx3Fz3jG06Z8t23uXctlrGs/QRKFUw/Tier_6_Kitchen.jpg','Cozinha','Pra quem gosta de receber'],
+    [B+'ZJSDhGkZjDdnUcjtdBZZyTbzXV8/ugEPNg/Tier_6_bedroom.jpg','Suíte','Bem-estar em primeiro lugar'],
+    [B+'cxzFSZn-hWUuz3CxNZ6rM5dO9J4/tM-fiA/Balcony_Palm_View.jpg','Varanda','De frente pra Palm Jumeirah']]}
+];
+const NEY = 'Em novembro de 2024 o Neymar comprou aqui uma cobertura da coleção Sky Mansion por AED 200 milhões, cerca de US$ 54 milhões, com piscina privativa e elevador que leva o carro até o apartamento.';
+const NEYSRC = 'Fonte: Gulf News e The National, novembro de 2024.';
+const FINE = 'Valores de lista, plano de pagamento e previsão de entrega conforme o Reelly em 1º de dezembro de 2026, sujeitos a alteração pela incorporadora. Dólar pela paridade fixa de 3,6725 AED. Imagens ilustrativas da incorporadora.';
+const C = {lat:25.16, lng:55.247};
+const TOP = 56, $ = s => document.getElementById(s);
+const stage = $('stage'), pinsEl = $('pins'), cards = $('cards'), sheet = $('sheet'), chip = $('chip'), marker = $('marker'), back = $('back');
+const tour = $('tour'), fin = $('final');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let Z0 = 0, intro = null, layers = [], cur = null, busy = false, slideI = 0, timer = 0;
+
+const url = (lat, lng, z) => `https://maps.google.com/maps?ll=${lat},${lng}&z=${z}&t=k&hl=pt-BR&output=embed`;
+const merc = (lat, lng, z) => { const s = 256 * 2 ** z, r = Math.sin(lat * Math.PI / 180); return [(lng + 180) / 360 * s, (0.5 - Math.log((1 + r) / (1 - r)) / (4 * Math.PI)) * s]; };
+const box = () => ({w: innerWidth, h: innerHeight + TOP});
+function mkLayer(lat, lng, z){
+  const d = document.createElement('div'); d.className = 'layer';
+  const f = document.createElement('iframe'); f.src = url(lat, lng, z); f.title = 'Mapa de satélite do Google'; f.tabIndex = -1; f.setAttribute('referrerpolicy','no-referrer-when-downgrade');
+  d.appendChild(f); stage.appendChild(d);
+  d.ready = new Promise(r => { f.onload = () => setTimeout(r, 350); setTimeout(r, 4000); });
+  return d;
+}
+function pinXY(p){ const {w, h} = box(), a = merc(p.lat, p.lng, Z0), c = merc(C.lat, C.lng, Z0); return [w / 2 + a[0] - c[0], h / 2 + a[1] - c[1]]; }
+function buildIntro(){
+  const z = innerWidth >= 980 && innerHeight >= 640 ? 12 : 11;
+  C.lat = z === 11 ? 25.168 : 25.152;
+  if (z !== Z0){ Z0 = z; if (intro) intro.remove(); intro = mkLayer(C.lat, C.lng, Z0); stage.prepend(intro); }
+  pinsEl.innerHTML = P.map((p, i) => { const [x, y] = pinXY(p); return `<button type="button" class="pin ${p.side}${p.star ? ' star' : ''}" data-i="${i}" style="left:${x}px;top:${y - TOP}px" aria-label="Voar até ${p.name}"><span class="dot"></span><span class="tag"><b>${p.short}</b><i>${p.star ? 'A cobertura do Neymar' : p.area}</i></span></button>`; }).join('');
+}
+cards.innerHTML = P.map((p, i) => `<button type="button" class="card" data-i="${i}"><img src="${p.thumb}" alt="" loading="lazy"><span><b>${p.short}</b><i>${p.area}</i><small>a partir de ${p.usd}</small>${p.star ? '<span class="badge">Neymar comprou aqui</span>' : ''}</span></button>`).join('');
+addEventListener('click', e => { const t = e.target.closest('[data-i]'); if (t && !busy && !cur) fly(P[+t.dataset.i]); });
+
+function anim(el, kf, o){ return el.animate(kf, Object.assign({fill: 'forwards'}, o)).finished; }
+async function step(A, Bl, fromA, toA, fromB, toB, dur){
+  const e = 'cubic-bezier(.55,0,.25,1)';
+  Bl.style.transformOrigin = '50% 50%';
+  const a = anim(A, [{transform: fromA}, {transform: toA}], {duration: dur, easing: e});
+  anim(Bl, [{transform: fromB}, {transform: toB}], {duration: dur, easing: e});
+  anim(Bl, [{opacity: 0}, {opacity: 0, offset: .4}, {opacity: 1}], {duration: dur, easing: 'linear'});
+  await a; A.style.visibility = 'hidden';
+}
+async function fly(p){
+  busy = true; cur = p; history.replaceState(null, '', '#' + p.id);
+  document.body.classList.add('fly');
+  const zs = [Z0 + 2, Z0 + 4, Z0 + 6];
+  layers = zs.map(z => { const d = mkLayer(p.lat, p.lng, z); d.style.opacity = 0; return d; });
+  chip.textContent = 'Voando até ' + p.area; chip.style.opacity = 1;
+  await Promise.all(layers.map(l => l.ready));
+  chip.style.opacity = 0;
+  const {w, h} = box(), [bx, by] = pinXY(p), cx = w / 2, cy = h / 2;
+  if (reduce){ layers.forEach(l => l.style.visibility = 'hidden'); const last = layers[2]; last.style.visibility = ''; last.style.opacity = 1; intro.style.visibility = 'hidden'; }
+  else {
+    intro.style.transformOrigin = `${bx}px ${by}px`;
+    await step(intro, layers[0], 'translate(0px,0px) scale(1)', `translate(${cx - bx}px,${cy - by}px) scale(4)`, `translate(${bx - cx}px,${by - cy}px) scale(.25)`, 'translate(0px,0px) scale(1)', 1900);
+    await step(layers[0], layers[1], 'scale(1)', 'scale(4)', 'scale(.25)', 'scale(1)', 1700);
+    await step(layers[1], layers[2], 'scale(1)', 'scale(4)', 'scale(.25)', 'scale(1)', 1700);
+  }
+  marker.classList.add('on'); back.classList.add('on');
+  showSheet(p); busy = false;
+  p.imgs.forEach(i => { const im = new Image(); im.src = i[0]; });
+}
+function showSheet(p){
+  sheet.innerHTML = `<div class="ey">${p.area} · ${p.dev}</div><h2>${p.name}</h2><p>${p.pitch}</p>`
+    + (p.star ? `<div class="ney">${NEY}<small>${NEYSRC}</small></div>` : '')
+    + `<div class="facts"><div><b>A partir de</b><span>${p.from} · ${p.usd}</span></div><div><b>Plantas</b><span>${p.beds}</span></div><div><b>Entrega prevista</b><span>${p.hand}</span></div></div>`
+    + `<div class="acts"><button type="button" class="btn" id="enter">${p.star ? 'Entrar no prédio do Neymar' : 'Entrar no projeto'}</button><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lng}" target="_blank" rel="noopener">Ver no Google Maps</a></div>`;
+  requestAnimationFrame(() => sheet.classList.add('on'));
+  $('enter').onclick = openTour;
+}
+function home(){
+  if (busy) return;
+  closeAll(); sheet.classList.remove('on'); marker.classList.remove('on'); back.classList.remove('on');
+  layers.forEach(l => l.animate([{opacity: 1}, {opacity: 0}], {duration: 600, fill: 'forwards'}).finished.then(() => l.remove()));
+  layers = [];
+  intro.getAnimations().forEach(a => a.cancel()); intro.style.visibility = '';
+  intro.animate([{opacity: 0}, {opacity: 1}], {duration: 700});
+  document.body.classList.remove('fly'); cur = null;
+  history.replaceState(null, '', location.pathname);
+}
+back.onclick = home;
+
+function openTour(){
+  const p = cur;
+  $('slides').innerHTML = p.imgs.map(i => `<div class="slide"><img src="${i[0]}" alt="${i[1]}"></div>`).join('');
+  $('bars').innerHTML = p.imgs.map(() => '<i><b></b></i>').join('');
+  tour.classList.add('on'); go(0);
+}
+function go(i){
+  const p = cur, n = p.imgs.length;
+  if (i >= n) return openFinal(); if (i < 0) i = 0;
+  slideI = i; clearTimeout(timer);
+  [...$('slides').children].forEach((s, k) => s.classList.toggle('on', k === i));
+  [...$('bars').children].forEach((b, k) => { const f = b.firstChild; f.getAnimations().forEach(a => a.cancel()); f.style.width = k < i ? '100%' : '0'; if (k === i && !reduce) f.animate([{width: '0'}, {width: '100%'}], {duration: 4800, fill: 'forwards'}); });
+  $('capTitle').textContent = p.imgs[i][1]; $('capSub').textContent = p.imgs[i][2];
+  timer = setTimeout(() => go(slideI + 1), 4800);
+}
+$('next').onclick = () => go(slideI + 1);
+$('prev').onclick = () => go(slideI - 1);
+$('skip').onclick = () => openFinal();
+$('close').onclick = closeAll;
+function closeAll(){ clearTimeout(timer); tour.classList.remove('on'); fin.classList.remove('on'); }
+function openFinal(){
+  const p = cur; clearTimeout(timer);
+  fin.innerHTML = `<img class="bg" src="${p.imgs[0][0]}" alt=""><div class="fin"><div class="ey">${p.name} · ${p.area}</div>`
+    + (p.star ? `<h2>O Neymar já escolheu <em>a dele.</em> E você?</h2><div class="ney">${NEY}<small>${NEYSRC}</small></div>`
+              : `<h2>É essa a <em>sua</em> casa?</h2>`)
+    + `<div class="facts"><div><b>A partir de</b><span>${p.from} · ${p.usd}</span></div><div><b>Entrega prevista</b><span>${p.hand}</span></div><div><b>Pagamento</b><span>${p.pay}</span></div></div>`
+    + `<div class="acts"><a class="btn" href="${DM}" target="_blank" rel="noopener">${p.star ? 'Quero conhecer o prédio do Neymar' : 'Agendar visita privada'}</a><button type="button" class="btn ghost" id="again">Ver outros endereços</button></div>`
+    + `<div class="sig">Paulo Oliva</div><div class="ey">Direct no Instagram · @pauloolivadubai</div><p class="fine">${FINE}</p></div>`;
+  tour.classList.remove('on'); fin.classList.add('on');
+  $('again').onclick = home;
+}
+addEventListener('keydown', e => {
+  if (tour.classList.contains('on')){ if (e.key === 'ArrowRight') go(slideI + 1); if (e.key === 'ArrowLeft') go(slideI - 1); }
+  if (e.key === 'Escape'){ if (tour.classList.contains('on') || fin.classList.contains('on')) closeAll(); else if (cur) home(); }
+});
+let rt = 0;
+addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (!cur) buildIntro(); }, 200); });
+buildIntro();
+const start = P.find(p => p.id === location.hash.slice(1));
+if (start) intro.ready.then(() => setTimeout(() => fly(start), 900));
+}
+</script>
+</body>
+</html>
