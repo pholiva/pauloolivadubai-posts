@@ -257,7 +257,7 @@ function mkLayer(lat, lng, z){
   const d = document.createElement('div'); d.className = 'layer';
   const f = document.createElement('iframe'); f.src = url(lat, lng, z); f.title = 'Mapa de satélite do Google'; f.tabIndex = -1; f.setAttribute('referrerpolicy','no-referrer-when-downgrade');
   d.appendChild(f); stage.appendChild(d);
-  d.ready = new Promise(r => { f.onload = () => setTimeout(r, 350); setTimeout(r, 4000); });
+  d.ready = new Promise(r => { f.onload = () => setTimeout(r, 1000); setTimeout(r, 5000); });
   d.ready.then(() => d.classList.add('ok'));
   return d;
 }
