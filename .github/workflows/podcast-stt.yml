@@ -1,0 +1,57 @@
+name: Podcast - transcrever
+
+on:
+  push:
+    paths:
+      - 'podcast/*/audio.ogg'
+      - 'tools/podcast/stt.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: podcast-stt
+  cancel-in-progress: false
+
+jobs:
+  stt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      matrix:
+        chunk: [0, 1, 2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Dependências
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q faster-whisper==1.1.0
+      - name: Transcrever parte ${{ matrix.chunk }}
+        run: python tools/podcast/stt.py ${{ matrix.chunk }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parte-${{ matrix.chunk }}
+          path: out/
+
+  juntar:
+    needs: stt
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: out
+          merge-multiple: true
+      - name: Juntar partes e salvar
+        run: |
+          python tools/podcast/stt.py merge
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add podcast
+          git commit -m "Podcast: transcrição [skip ci]" || exit 0
+          git pull --rebase
+          git push
