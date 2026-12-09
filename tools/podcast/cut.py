@@ -15,6 +15,7 @@ import subprocess
 import sys
 
 W, H = 1080, 1920
+FPS = int(os.environ.get('CUT_FPS', 25))
 GLOBAL_FIX = [('do bike', 'Dubai'), ('sobre construídos,', 'superconstruídos,'), ('oferta de mais,', 'oferta demais,'),
               ('uma pula uma população que que', 'uma população que'), ('afeitação,', 'afetação,'),
               ('europô', 'europeu'), ('não vaga,', 'não paga,'), ('caralho,', 'cara,'), ('com sessão', 'com exceção'),
@@ -219,23 +220,26 @@ def main(clip_path, src, tr_path, out):
                        check=True, stdout=subprocess.DEVNULL)
 
     # monta: trechos -> 1080x1920 -> gradiente -> legendas; áudio normalizado + trilha com ducking
-    fc, vl, al = [], [], []
+    # cada trecho entra como uma entrada própria com busca rápida (-ss antes do -i), sem decodificar o episódio todo
+    fc, vl, al, inputs = [], [], [], []
+    n = len(ranges)
     for i, (a, b) in enumerate(ranges):
-        fc.append(f'[0:v]trim={a}:{b},setpts=PTS-STARTPTS,scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,'
-                  f'crop={W}:{H},setsar=1,fps=30[v{i}]')
-        fc.append(f'[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.02,afade=t=out:st={b - a - 0.03:.3f}:d=0.03[a{i}]')
+        inputs += ['-ss', f'{a:.3f}', '-t', f'{b - a:.3f}', '-i', src]
+        fc.append(f'[{i}:v]setpts=PTS-STARTPTS,scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,'
+                  f'crop={W}:{H},setsar=1,fps={FPS}[v{i}]')
+        fc.append(f'[{i}:a]asetpts=PTS-STARTPTS,aresample=48000,afade=t=in:d=0.02,'
+                  f'afade=t=out:st={b - a - 0.03:.3f}:d=0.03[a{i}]')
         vl.append(f'[v{i}]')
         al.append(f'[a{i}]')
-    n = len(ranges)
     fc.append(''.join(x + y for x, y in zip(vl, al)) + f'concat=n={n}:v=1:a=1[vc][ac]')
     ass_esc = ass.replace(':', '\\:')
-    fc.append(f'[vc][1:v]overlay=0:0,ass=\'{ass_esc}\':fontsdir=\'{FONTS}\',format=yuv420p[vout]')
+    fc.append(f'[vc][{n}:v]overlay=0:0:shortest=1,ass=\'{ass_esc}\':fontsdir=\'{FONTS}\',format=yuv420p[vout]')
     fc.append('[ac]highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=10:release=200,'
               'loudnorm=I=-14:TP=-1.5:LRA=9,asplit=2[sp][sc]')
-    inputs = ['-i', src, '-loop', '1', '-i', grad]
+    inputs += ['-loop', '1', '-framerate', str(FPS), '-i', grad]
     if not clip.get('no_music'):
         inputs += ['-i', music]
-        fc.append(f'[2:a]atrim=1.8:{total + 1.8:.3f},asetpts=PTS-STARTPTS,volume={clip.get("music_vol", 0.16)},'
+        fc.append(f'[{n + 1}:a]atrim=1.8:{total + 1.8:.3f},asetpts=PTS-STARTPTS,volume={clip.get("music_vol", 0.16)},'
                   'afade=t=in:d=0.4[mu]')
         fc.append('[mu][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[mud]')
         fc.append(f'[sp][mud]amix=inputs=2:duration=first:normalize=0,afade=t=out:st={total - 0.6:.3f}:d=0.6[aout]')
@@ -243,7 +247,7 @@ def main(clip_path, src, tr_path, out):
         fc.append('[sc]anullsink')
         fc.append('[sp]anull[aout]')
     cmd = ['ffmpeg', '-v', 'error', '-y'] + inputs + ['-filter_complex', ';'.join(fc), '-map', '[vout]', '-map', '[aout]',
-           '-t', f'{total:.3f}', '-c:v', 'libx264', '-preset', os.environ.get('CUT_PRESET', 'medium'), '-crf', '19',
+           '-t', f'{total:.3f}', '-c:v', 'libx264', '-preset', os.environ.get('CUT_PRESET', 'medium'), '-crf', os.environ.get('CUT_CRF', '19'),
            '-profile:v', 'high', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', out]
     subprocess.run(cmd, check=True)
     print(out, f'{total:.1f}s')
