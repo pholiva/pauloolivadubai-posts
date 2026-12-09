@@ -1,0 +1,364 @@
+{
+ "01": {
+  "ranges": [
+   [
+    1140.15,
+    1211.42
+   ]
+  ],
+  "kicker": "Investimento fora do Brasil",
+  "headline": [
+   [
+    [
+     "O brasileiro ",
+     false
+    ],
+    [
+     "demora 10 anos",
+     true
+    ]
+   ],
+   [
+    [
+     "pra decidir investir fora",
+     false
+    ]
+   ]
+  ],
+  "hi": [
+   "flórida",
+   "decisão",
+   "chave"
+  ]
+ },
+ "02": {
+  "ranges": [
+   [
+    1211.6,
+    1292.4
+   ]
+  ],
+  "kicker": "Mercado de Dubai",
+  "headline": [
+   [
+    [
+     "Dubai já virou a",
+     false
+    ]
+   ],
+   [
+    [
+     "Flórida de 2020?",
+     true
+    ]
+   ]
+  ],
+  "hi": [
+   "flórida",
+   "boom",
+   "dubai"
+  ]
+ },
+ "03": {
+  "ranges": [
+   [
+    1292.9,
+    1311.4
+   ],
+   [
+    1320.22,
+    1341.0
+   ],
+   [
+    1358.3,
+    1409.45
+   ]
+  ],
+  "kicker": "Onde comprar em Dubai",
+  "headline": [
+   [
+    [
+     "Nem todo estúdio",
+     true
+    ]
+   ],
+   [
+    [
+     "em Dubai é bom negócio",
+     false
+    ]
+   ]
+  ],
+  "hi": [
+   "seletivo",
+   "estúdio",
+   "bairro",
+   "construtora",
+   "projeto",
+   "unidade",
+   "dobrar"
+  ],
+  "fix": [
+   [
+    "brasil a não no brasil que ela",
+    "Brasil. Ah, não, no Brasil ele"
+   ]
+  ]
+ },
+ "04": {
+  "ranges": [
+   [
+    1419.35,
+    1479.85
+   ],
+   [
+    1646.15,
+    1686.45
+   ]
+  ],
+  "kicker": "Off-plan em Dubai",
+  "headline": [
+   [
+    [
+     "Construtora famosa",
+     false
+    ]
+   ],
+   [
+    [
+     "nem sempre entrega bem",
+     true
+    ]
+   ]
+  ],
+  "hi": [
+   "marketing",
+   "entrega",
+   "atraso",
+   "histórico",
+   "assessorado"
+  ]
+ },
+ "05": {
+  "ranges": [
+   [
+    1502.9,
+    1623.2
+   ]
+  ],
+  "kicker": "Segurança do investidor",
+  "headline": [
+   [
+    [
+     "E se a construtora",
+     false
+    ]
+   ],
+   [
+    [
+     "quebrar no meio da obra?",
+     true
+    ]
+   ]
+  ],
+  "hi": [
+   "escrow",
+   "governo",
+   "banco",
+   "independente",
+   "protege"
+  ]
+ },
+ "06": {
+  "ranges": [
+   [
+    596.2,
+    601.9
+   ],
+   [
+    687.0,
+    777.0
+   ]
+  ],
+  "kicker": "Saída fiscal",
+  "headline": [
+   [
+    [
+     "Quem tá saindo do Brasil",
+     false
+    ]
+   ],
+   [
+    [
+     "agora é o ",
+     false
+    ],
+    [
+     "1%",
+     true
+    ]
+   ]
+  ],
+  "hi": [
+   "patrimônio",
+   "imposto",
+   "perfil",
+   "residência"
+  ]
+ },
+ "07": {
+  "ranges": [
+   [
+    621.8,
+    682.55
+   ]
+  ],
+  "kicker": "Perfil do investidor",
+  "headline": [
+   [
+    [
+     "Quem compra em Dubai",
+     false
+    ]
+   ],
+   [
+    [
+     "já investiu fora antes",
+     true
+    ]
+   ]
+  ],
+  "hi": [
+   "investidor",
+   "experiência",
+   "tributária"
+  ]
+ },
+ "08": {
+  "ranges": [
+   [
+    921.3,
+    955.15
+   ],
+   [
+    1042.5,
+    1113.9
+   ]
+  ],
+  "kicker": "Morar em Dubai",
+  "headline": [
+   [
+    [
+     "Não fala inglês?",
+     false
+    ]
+   ],
+   [
+    [
+     "Dubai ainda é pra você",
+     true
+    ]
+   ]
+  ],
+  "hi": [
+   "inglês",
+   "imersão",
+   "estrangeira",
+   "barco"
+  ]
+ },
+ "09": {
+  "ranges": [
+   [
+    452.2,
+    464.62
+   ],
+   [
+    473.55,
+    534.75
+   ]
+  ],
+  "kicker": "Sair do Brasil",
+  "headline": [
+   [
+    [
+     "Paraguai ou Dubai?",
+     false
+    ]
+   ],
+   [
+    [
+     "Não dá pra comparar",
+     true
+    ]
+   ]
+  ],
+  "hi": [
+   "qualidade",
+   "tributário",
+   "praia",
+   "europeu"
+  ]
+ },
+ "10": {
+  "ranges": [
+   [
+    306.9,
+    364.4
+   ]
+  ],
+  "kicker": "Sair do Brasil",
+  "headline": [
+   [
+    [
+     "O Brasil tem tudo...",
+     false
+    ]
+   ],
+   [
+    [
+     "mas quem consegue pagar?",
+     true
+    ]
+   ]
+  ],
+  "hi": [
+   "tudo",
+   "iPhone",
+   "telefone"
+  ]
+ },
+ "11": {
+  "ranges": [
+   [
+    224.45,
+    252.6
+   ],
+   [
+    72.0,
+    98.3
+   ]
+  ],
+  "kicker": "Minha história",
+  "headline": [
+   [
+    [
+     "Aos 4 anos eu já sabia",
+     false
+    ]
+   ],
+   [
+    [
+     "que ia morar fora",
+     true
+    ]
+   ]
+  ],
+  "hi": [
+   "neve",
+   "futebol",
+   "dubai",
+   "suíça"
+  ]
+ }
+}
