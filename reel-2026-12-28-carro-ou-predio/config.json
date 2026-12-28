@@ -1,0 +1,22 @@
+{"saida":"reel-carro-ou-predio","musica":"musica.wav","voz":false,
+"cenas":[
+{"arquivo":"banco.mp4","de":0.1,"ate":2.81,"foco":[0.52,0.44],"zoom":[1,1.06]},
+{"arquivo":"lobby.mp4","de":0.1,"ate":2.82,"foco":[0.42,0.60],"zoom":[1,1.04],"transicao":"whip"},
+{"arquivo":"console.mp4","de":0.1,"ate":2.82,"foco":[0.50,0.56],"zoom":[1,1.06],"transicao":"zoom"},
+{"arquivo":"garagem.mp4","de":0.1,"ate":2.81,"foco":[0.64,0.30],"zoom":[1,1.03],"transicao":"luz"},
+{"arquivo":"sala.mp4","de":0.05,"ate":1.41,"foco":[0.36,0.62],"zoom":[1,1.02],"transicao":"whip"},
+{"arquivo":"vista.mp4","de":0.2,"ate":4.27,"foco":0.5,"zoom":[1,1.06],"transicao":"zoom"}],
+"manchete":{"texto":"Carro ou *prédio*?","ate":10.86},
+"legendas":[
+{"de":1.36,"ate":2.71,"texto":"Fácil, esse é *carro*"},
+{"de":2.71,"ate":4.07,"texto":"E esse?"},
+{"de":4.07,"ate":5.43,"texto":"*Prédio.* É o lobby"},
+{"de":5.43,"ate":6.79,"texto":"E esse aqui?"},
+{"de":6.79,"ate":8.15,"texto":"*Carro* de novo"},
+{"de":8.15,"ate":9.50,"texto":"Agora complica"},
+{"de":9.50,"ate":10.86,"texto":"É a *garagem do prédio*"},
+{"de":10.86,"ate":12.22,"texto":"E tem carro até *na sala*"},
+{"de":12.22,"ate":14.0,"texto":"Em Dubai, marca de carro já *virou endereço*"},
+{"de":14.0,"ate":16.29,"texto":"Você moraria em um?\n*SIM ou NÃO*"}],
+"notas":[{"de":2.9,"ate":5.2,"texto":"Imagens ilustrativas"},{"de":8.35,"ate":12.1,"texto":"Imagens ilustrativas"}],
+"capa":{"tempo":11.6,"texto":"Carro ou *prédio*?"}}
