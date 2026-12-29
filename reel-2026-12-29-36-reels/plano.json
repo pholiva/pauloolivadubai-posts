@@ -1,0 +1,818 @@
+[
+ {
+  "id": "p02-gravar-os-seus",
+  "tipo": "frase",
+  "v": "infdia",
+  "de": 6,
+  "ate": 13,
+  "texto": [
+   "Um dia você para de",
+   "salvar vídeo de Dubai",
+   "*e começa a gravar os seus.*"
+  ],
+  "cap": "@pauloolivadubai Marca quem vai gravar com você 👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "Um dia o vídeo de Dubai vai ser seu",
+  "y": 330,
+  "tam": 74,
+  "escuro": 0.7,
+  "n": 1,
+  "mus": 0
+ },
+ {
+  "id": "n1-leblon-marina",
+  "tipo": "numeros",
+  "v": "infnoite",
+  "de": 11.4,
+  "ate": 19.6,
+  "texto": [
+   "“Tenho 10 milhões e quero o Leblon.”",
+   "Boa, irmão. Na média, dá uns 330 m² no bairro mais caro do Brasil.",
+   "Com os mesmos 10 milhões, na Dubai Marina dá uns 250 m², já separando as taxas.",
+   "É menor? É. Só que lá embaixo tem barco, praia e uma roda-gigante acesa a noite toda. E o aluguel entra em moeda colada no dólar.",
+   "*No Leblon você é vizinho do ator da novela. Na Marina você é vizinho do iate.*"
+  ],
+  "cap": "@pauloolivadubai LEBLON ou MARINA, com 10 milhões na mão? 👇 Médias de anúncio e de mercado de outubro e novembro de 2026, valores aproximados, câmbio de dezembro de 2026.\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "Leblon ou Dubai Marina com 10 milhões?",
+  "vel": 0.7,
+  "capa": [
+   "Leblon",
+   "*ou Dubai Marina?*"
+  ],
+  "escuro": 0.62,
+  "n": 2,
+  "mus": 5.43
+ },
+ {
+  "id": "h1-custos",
+  "tipo": "manchete",
+  "v": "viter",
+  "de": 0.2,
+  "ate": 7.2,
+  "texto": [
+   "5 custos que",
+   "*brasileiro esquece*",
+   "ao comprar em Dubai"
+  ],
+  "cap": "@pauloolivadubai Salva antes de fechar negócio:\n\n1. Registro no Dubai Land Department: 4% do valor do imóvel\n2. Taxas administrativas do registro, que mudam de projeto pra projeto\n3. Condomínio, cobrado por pé quadrado, todo ano\n4. Depósito da água e da luz (DEWA) quando pega a chave\n5. Câmbio e imposto pra mandar o dinheiro do Brasil\n\nQual desses te pegou de surpresa? 👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "Os custos que ninguém soma antes de comprar em Dubai",
+  "y": 1010,
+  "tam": 84,
+  "escuro": 0.64,
+  "n": 3,
+  "mus": 10.87
+ },
+ {
+  "id": "e1-lies",
+  "tipo": "lista",
+  "v": "infnoite",
+  "de": 19.2,
+  "ate": 25.8,
+  "texto": [
+   "9 lies we all tell",
+   "when we move to Dubai"
+  ],
+  "cap": "@pauloolivadubai Be honest, which one was yours? 😂👇\n\nFollow for the real Dubai 🇦🇪",
+  "yt": "9 lies everyone tells when they move to Dubai",
+  "itens": [
+   "“I'm only staying two years”",
+   "“I'm going to save so much”",
+   "“I'll learn Arabic”",
+   "“Beach every weekend”",
+   "“I'll cook at home”",
+   "“I don't need a car”",
+   "“Summer can't be that bad”",
+   "“I'll stop ordering coffee to my door”",
+   "*“I'll rent for now”*"
+  ],
+  "vel": 0.8,
+  "capa": [
+   "9 lies we all",
+   "tell when we",
+   "*move to Dubai*"
+  ],
+  "escuro": 0.55,
+  "n": 4,
+  "mus": 16.31
+ },
+ {
+  "id": "p04-chuteira-gravata",
+  "tipo": "frase",
+  "v": "smoking",
+  "de": 0.3,
+  "ate": 5.8,
+  "texto": [
+   "Já entrei em campo",
+   "de chuteira.",
+   "Hoje eu entro",
+   "*de gravata borboleta.*"
+  ],
+  "cap": "@pauloolivadubai Mudar de carreira dá medo. Ficar parado dá mais. Qual foi a sua maior virada? 👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "De jogador de futebol a corretor em Dubai",
+  "y": 225,
+  "tam": 74,
+  "vel": 0.85,
+  "zoom": 1.13,
+  "zx": 0.75,
+  "zy": 0,
+  "escuro": 0.9,
+  "n": 5,
+  "mus": 21.75
+ },
+ {
+  "id": "l1-fases",
+  "tipo": "lista",
+  "v": "infdia",
+  "de": 0,
+  "ate": 6.4,
+  "texto": [
+   "Fases do brasileiro",
+   "em Dubai"
+  ],
+  "cap": "@pauloolivadubai Em qual fase você tá? Marca quem travou no mês 1 😂👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "As fases de todo brasileiro que muda pra Dubai",
+  "itens": [
+   "Dia 1: filma até o elevador",
+   "Semana 1: converte tudo pra real",
+   "Mês 1: “vou economizar muito aqui”",
+   "Mês 3: 22 graus e já pega o casaco",
+   "Mês 6: “yalla” em toda frase",
+   "Ano 1: explica Dubai pra todo mundo",
+   "*Ano 2: cansou de pagar aluguel*"
+  ],
+  "num": false,
+  "vel": 0.78,
+  "al": "l",
+  "capa": [
+   "Fases do",
+   "*brasileiro*",
+   "em Dubai"
+  ],
+  "escuro": 0.5,
+  "n": 6,
+  "mus": 0
+ },
+ {
+  "id": "c1-bugatti",
+  "tipo": "frase",
+  "v": "bugatti",
+  "de": 1.5,
+  "ate": 8.4,
+  "texto": [
+   "Bugatti na garagem",
+   "ou *Bugatti no endereço?*"
+  ],
+  "cap": "@pauloolivadubai O prédio da Bugatti fica em Business Bay. GARAGEM ou ENDEREÇO? 👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "Você preferia o carro ou o apartamento da Bugatti?",
+  "y": 1080,
+  "tam": 78,
+  "zoom": 1.12,
+  "zy": 0.1,
+  "n": 7,
+  "mus": 5.43
+ },
+ {
+  "id": "h4-bairros",
+  "tipo": "manchete",
+  "v": "lago",
+  "de": 6.6,
+  "ate": 13.6,
+  "texto": [
+   "7 bairros de Dubai",
+   "pra quem quer",
+   "*morar bem*"
+  ],
+  "cap": "@pauloolivadubai Cada um pra um tipo de vida:\n\n1. Palm Jumeirah: praia na porta e prédio de marca\n2. Downtown: Burj Khalifa na janela\n3. Dubai Hills: família, parque e golfe\n4. Business Bay: canal e trabalho do lado\n5. Dubai Marina: barco e vida a pé\n6. Dubai Creek Harbour: calma com vista pro skyline\n7. Jumeirah: casa baixa perto do mar\n\nQual combina com você? Fala o número 👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "Em qual bairro de Dubai você moraria?",
+  "y": 330,
+  "tam": 88,
+  "escuro": 0.7,
+  "n": 8,
+  "mus": 10.87
+ },
+ {
+  "id": "p07-your-sign",
+  "tipo": "frase",
+  "v": "lago",
+  "de": 0,
+  "ate": 7,
+  "texto": [
+   "You asked for a sign.",
+   "*Book the flight.*"
+  ],
+  "cap": "@pauloolivadubai Send this to the one who keeps saying “next year” ✈️\n\nFollow for the real Dubai 🇦🇪",
+  "yt": "This is your sign to book the flight to Dubai",
+  "y": 330,
+  "tam": 86,
+  "escuro": 0.7,
+  "n": 9,
+  "mus": 16.31
+ },
+ {
+  "id": "n4-portugal",
+  "tipo": "numeros",
+  "v": "lago",
+  "de": 14,
+  "ate": 24,
+  "texto": [
+   "“Vou comprar um imóvel em Portugal pra tirar o Golden Visa.”",
+   "Irmão, essa porta fechou em outubro de 2023. Imóvel lá não dá mais esse visto.",
+   "Em Dubai, com imóvel a partir de 2 milhões de dirhams, uns 3,1 milhões de reais, você já pode pedir o Golden Visa de 10 anos. Até na planta.",
+   "Perde o pastel de nata na esquina? Perde.",
+   "*Mas nunca mais procura o casaco.*"
+  ],
+  "cap": "@pauloolivadubai LISBOA ou DUBAI pra recomeçar? 👇 Valor aproximado, câmbio de dezembro de 2026.\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "Golden Visa: Portugal fechou, Dubai abriu",
+  "vel": 0.85,
+  "capa": [
+   "Portugal",
+   "*ou Dubai?*"
+  ],
+  "escuro": 0.5,
+  "n": 10,
+  "mus": 21.75
+ },
+ {
+  "id": "h9-pechincha",
+  "tipo": "manchete",
+  "v": "souk",
+  "de": 0,
+  "ate": 7,
+  "texto": [
+   "4 coisas pra pechinchar",
+   "*antes de assinar*",
+   "*em Dubai*"
+  ],
+  "cap": "@pauloolivadubai No souk todo mundo pede desconto. No apê quase ninguém lembra:\n\n1. O plano de pagamento\n2. Quem paga os 4% do registro\n3. Andar e posição melhores pelo mesmo preço\n4. Condomínio incluso no começo\n\nNem sempre dão. Mas só ganha quem pede. Você pechincha ou tem vergonha? 😂👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "O que dá pra negociar antes de comprar em Dubai",
+  "y": 330,
+  "tam": 80,
+  "n": 11,
+  "mus": 0
+ },
+ {
+  "id": "e3-tourist-resident",
+  "tipo": "lista",
+  "v": "souk",
+  "de": 2.6,
+  "ate": 9.8,
+  "texto": [
+   "Tourist vs resident",
+   "in Dubai"
+  ],
+  "cap": "@pauloolivadubai Which one are you now? 😂👇\n\nFollow for the real Dubai 🇦🇪",
+  "yt": "Tourist vs resident in Dubai",
+  "itens": [
+   "Tourist: “It's so hot!”",
+   "Resident: “Lovely weather today.”",
+   "Tourist: “Let's walk there.”",
+   "Resident: “Where's the valet?”",
+   "Tourist: “A gold cappuccino!”",
+   "Resident: “A karak, please.”",
+   "Tourist: “I could live here.”",
+   "*Resident: “I said that in 2019.”*"
+  ],
+  "num": false,
+  "vel": 0.85,
+  "capa": [
+   "Tourist",
+   "vs",
+   "*resident*"
+  ],
+  "n": 12,
+  "mus": 5.43
+ },
+ {
+  "id": "p06-segunda",
+  "tipo": "frase",
+  "v": "praia",
+  "de": 0.1,
+  "ate": 6.8,
+  "texto": [
+   "Se a sua segunda-feira",
+   "fosse assim,",
+   "*você ainda reclamava dela?*"
+  ],
+  "cap": "@pauloolivadubai SIM ou NÃO? Marca o amigo que reclama até no paraíso 😂👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "E se toda segunda-feira fosse assim?",
+  "y": 330,
+  "tam": 72,
+  "escuro": 0.7,
+  "n": 13,
+  "mus": 10.87
+ },
+ {
+  "id": "l2-tradutor",
+  "tipo": "lista",
+  "v": "domo",
+  "de": 2.5,
+  "ate": 10.5,
+  "texto": [
+   "Tradutor de Dubai",
+   "pra brasileiro"
+  ],
+  "cap": "@pauloolivadubai Qual você já fala sem perceber? 😂👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "Tradutor de Dubai pra brasileiro",
+  "itens": [
+   "Inshallah = talvez",
+   "Yalla = bora",
+   "Khalas = acabou o assunto",
+   "Habibi = amigo, cliente, motorista",
+   "Five minutes = vinte",
+   "Maalish = deixa pra lá",
+   "No problem = tem um problema",
+   "*Off-plan = na planta*"
+  ],
+  "num": false,
+  "al": "c",
+  "capa": [
+   "Tradutor de Dubai",
+   "*pra brasileiro*"
+  ],
+  "escuro": 0.5,
+  "n": 14,
+  "mus": 16.31
+ },
+ {
+  "id": "h2-planta-bonita",
+  "tipo": "manchete",
+  "v": "viter",
+  "de": 8.1,
+  "ate": 14.9,
+  "texto": [
+   "4 erros de quem",
+   "compra só pela",
+   "*planta bonita*"
+  ],
+  "cap": "@pauloolivadubai Planta bonita todo mundo tem. Olha isso antes:\n\n1. Não pesquisar o que a construtora já entregou\n2. Não perguntar quanto é o condomínio por pé quadrado\n3. Não perguntar o que vai subir na frente da sua vista\n4. Confiar na data do folder e não ler a do contrato\n\nManda pra quem tá olhando imóvel agora 👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "Comprou só pela planta bonita? Cuidado",
+  "y": 1010,
+  "tam": 84,
+  "escuro": 0.64,
+  "n": 15,
+  "mus": 21.75
+ },
+ {
+  "id": "p12-atraca",
+  "tipo": "frase",
+  "v": "lancha",
+  "de": 0,
+  "ate": 5.6,
+  "texto": [
+   "Tem gente que estaciona.",
+   "*Tem gente que atraca.*"
+  ],
+  "cap": "@pauloolivadubai Vida de carro ou vida de barco? 👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "Em Dubai tem gente que não estaciona, atraca",
+  "y": 330,
+  "tam": 78,
+  "vel": 0.8,
+  "n": 16,
+  "mus": 0
+ },
+ {
+  "id": "n2-ipanema-palm",
+  "tipo": "numeros",
+  "v": "infdia",
+  "de": 9.6,
+  "ate": 18.6,
+  "texto": [
+   "“Com 15 milhões eu fico em Ipanema.”",
+   "Fica bem. Na média, dá uns 520 m².",
+   "Na Palm Jumeirah, os mesmos 15 milhões dão uns 200 m², já separando as taxas.",
+   "É menos da metade? É. Só que você acorda numa ilha que o homem desenhou e ainda pode pedir o Golden Visa de 10 anos.",
+   "*Ipanema tem a garota.\nA Palm tem a ilha inteira.*"
+  ],
+  "cap": "@pauloolivadubai IPANEMA ou PALM, com 15 milhões? 👇 Médias de anúncio e de mercado de outubro e novembro de 2026, valores aproximados, câmbio de dezembro de 2026.\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "Ipanema ou Palm Jumeirah com 15 milhões?",
+  "vel": 0.78,
+  "capa": [
+   "Ipanema",
+   "*ou Palm Jumeirah?*"
+  ],
+  "escuro": 0.5,
+  "n": 17,
+  "mus": 5.43
+ },
+ {
+  "id": "e6-normal",
+  "tipo": "lista",
+  "v": "boatshow",
+  "de": 4,
+  "ate": 12.2,
+  "texto": [
+   "8 totally normal things",
+   "to see in Dubai"
+  ],
+  "cap": "@pauloolivadubai What would you add? 👇\n\nFollow for the real Dubai 🇦🇪",
+  "yt": "8 totally normal things to see in Dubai",
+  "itens": [
+   "A Lamborghini with police lights",
+   "Gold on your cappuccino",
+   "A robot bringing your lunch",
+   "A dog wearing shoes in July",
+   "A winter coat at 24°C",
+   "A car on display at a boat show",
+   "A queue of supercars at the mall",
+   "*A crane. There's always a crane.*"
+  ],
+  "capa": [
+   "8 totally",
+   "*normal things*",
+   "to see in Dubai"
+  ],
+  "n": 18,
+  "mus": 10.87
+ },
+ {
+  "id": "p13-cafe",
+  "tipo": "frase",
+  "v": "domo",
+  "de": 0,
+  "ate": 7.4,
+  "texto": [
+   "Não é aeroporto.",
+   "Não é estufa.",
+   "*É só um café por aqui.*"
+  ],
+  "cap": "@pauloolivadubai Você tomava café aqui todo dia ou só no domingo? ☕👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "Não é aeroporto, é um café",
+  "y": 330,
+  "tam": 80,
+  "escuro": 0.7,
+  "n": 19,
+  "mus": 16.31
+ },
+ {
+  "id": "h7-esporte-2027",
+  "tipo": "manchete",
+  "v": "basquete",
+  "de": 0,
+  "ate": 7.2,
+  "texto": [
+   "5 eventos de esporte",
+   "pra ver em Dubai",
+   "*em 2027*"
+  ],
+  "cap": "@pauloolivadubai Já dá pra marcar a viagem em cima:\n\n1. 24H Dubai, corrida de carro: 8 a 10 de janeiro\n2. Tênis, Dubai Duty Free Championships: 14 a 27 de fevereiro\n3. UAE Tour, ciclismo: 15 a 21 de fevereiro\n4. Gold Cup de polo: 3 a 20 de março\n5. Dubai World Cup, corrida de cavalo: 27 de março\n\nQual desses te traz pra cá? 👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "Os eventos de esporte pra ver em Dubai em 2027",
+  "y": 330,
+  "tam": 86,
+  "n": 20,
+  "mus": 21.75
+ },
+ {
+  "id": "p08-por-do-sol",
+  "tipo": "frase",
+  "v": "infdia",
+  "de": 13.2,
+  "ate": 19.5,
+  "texto": [
+   "Manda esse pôr do sol",
+   "pra pessoa que você quer",
+   "*trazer pra Dubai.*"
+  ],
+  "cap": "@pauloolivadubai Nem precisa escrever nada. Só manda 🌅\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "Manda esse pôr do sol pra alguém",
+  "y": 330,
+  "tam": 74,
+  "vel": 0.9,
+  "escuro": 0.7,
+  "n": 21,
+  "mus": 0
+ },
+ {
+  "id": "c2-angra",
+  "tipo": "frase",
+  "v": "m_angra",
+  "de": 0,
+  "ate": 8.1,
+  "texto": [
+   "Lancha em Angra",
+   "15 dias por ano",
+   "ou *apê com essa vista*",
+   "*o ano inteiro?*"
+  ],
+  "cap": "@pauloolivadubai LANCHA ou APÊ? E não vale falar os dois 😂👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "Lancha em Angra ou apê em Dubai?",
+  "y": 330,
+  "tam": 78,
+  "escuro": 0.74,
+  "n": 22,
+  "mus": 5.43
+ },
+ {
+  "id": "e2-made-it",
+  "tipo": "lista",
+  "v": "m_luxo",
+  "de": 0,
+  "ate": 8.13,
+  "texto": [
+   "You know you made it",
+   "in Dubai when"
+  ],
+  "cap": "@pauloolivadubai How many so far? Be honest 😎👇\n\nFollow for the real Dubai 🇦🇪",
+  "yt": "You know you made it in Dubai when...",
+  "itens": [
+   "The valet knows your name",
+   "You stopped converting prices",
+   "You have “a guy” for everything",
+   "Your car lives in air conditioning",
+   "The concierge calls you first",
+   "You say “just take the boat”",
+   "Your dog has a spa day",
+   "*You're the landlord*"
+  ],
+  "capa": [
+   "You know you",
+   "*made it*",
+   "in Dubai when"
+  ],
+  "n": 23,
+  "mus": 10.87
+ },
+ {
+  "id": "p01-voo",
+  "tipo": "frase",
+  "v": "dirigindo",
+  "de": 0,
+  "ate": 7.4,
+  "texto": [
+   "Você não tá atrasado.",
+   "Você só ainda não pegou",
+   "*o voo pra Dubai.*"
+  ],
+  "cap": "@pauloolivadubai Manda pra quem precisa ler isso hoje ✈️\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "Você não tá atrasado, só não pegou esse voo ainda",
+  "y": 330,
+  "tam": 78,
+  "n": 24,
+  "mus": 16.31
+ },
+ {
+  "id": "l3-folder",
+  "tipo": "lista",
+  "v": "viter",
+  "de": 12.1,
+  "ate": 16.9,
+  "texto": [
+   "O que tá no folder",
+   "e o que você pergunta"
+  ],
+  "cap": "@pauloolivadubai Salva e leva pra reunião. Já caiu em alguma? 👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "O que perguntar quando o folder fala bonito",
+  "itens": [
+   "“Vista mar”: de qual andar?",
+   "“Entrega em breve”: qual data tá no contrato?",
+   "“Condomínio baixo”: quanto por pé quadrado?",
+   "“Últimas unidades”: quantas, exatamente?",
+   "“Do lado do metrô”: já existe ou vai existir?",
+   "*“Oportunidade única”: única até amanhã?*"
+  ],
+  "num": false,
+  "vel": 0.55,
+  "larg": 900,
+  "tami": 41,
+  "capa": [
+   "O que tá no folder",
+   "*e o que você*",
+   "*pergunta*"
+  ],
+  "tamcapa": 92,
+  "n": 25,
+  "mus": 21.75
+ },
+ {
+  "id": "h8-marca-virou-endereco",
+  "tipo": "manchete",
+  "v": "bugatti",
+  "de": 0,
+  "ate": 7,
+  "texto": [
+   "4 marcas de carro",
+   "que *viraram endereço*",
+   "nos Emirados"
+  ],
+  "cap": "@pauloolivadubai Do volante pra porta de casa:\n\n1. Bugatti, em Business Bay\n2. Mercedes-Benz, em Downtown\n3. Mansory, em Ras Al Khor\n4. Aston Martin, em Al Marjan Island, Ras Al Khaimah\n\nEm qual você moraria? 👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "Marca de carro que virou prédio nos Emirados",
+  "y": 1010,
+  "tam": 84,
+  "n": 26,
+  "mus": 0
+ },
+ {
+  "id": "p03-future-me",
+  "tipo": "frase",
+  "v": "infnoite",
+  "de": 5.5,
+  "ate": 12.7,
+  "texto": [
+   "Dear future me,",
+   "*I hope you're reading*",
+   "*this in Dubai.*"
+  ],
+  "cap": "@pauloolivadubai Send this to your future self ✨\n\nFollow for the real Dubai 🇦🇪",
+  "yt": "Dear future me, I hope you made it to Dubai",
+  "y": 330,
+  "tam": 80,
+  "n": 27,
+  "mus": 5.43
+ },
+ {
+  "id": "n3-jardins-business-bay",
+  "tipo": "numeros",
+  "v": "ruanoite",
+  "de": 0,
+  "ate": 9.8,
+  "texto": [
+   "“Com 8 milhões eu moro nos Jardins.”",
+   "Mora bem. Na média, dá uns 420 m².",
+   "Em Business Bay, os mesmos 8 milhões dão uns 190 m², já separando as taxas.",
+   "É menor? É. Mas você volta pra casa de vidro aberto, meia-noite, vendo o Burj Khalifa no fim da rua.",
+   "*Nos Jardins você também abre o vidro. Só que é pra ver se o farol abriu.*"
+  ],
+  "cap": "@pauloolivadubai JARDINS ou BUSINESS BAY, com 8 milhões? 👇 Médias de anúncio e de mercado de outubro e novembro de 2026, valores aproximados, câmbio de dezembro de 2026.\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "Jardins ou Business Bay com 8 milhões?",
+  "vel": 0.85,
+  "capa": [
+   "Jardins",
+   "*ou Business Bay?*"
+  ],
+  "escuro": 0.62,
+  "n": 28,
+  "mus": 10.87
+ },
+ {
+  "id": "h3-antes-da-entrada",
+  "tipo": "manchete",
+  "v": "viter",
+  "de": 20.8,
+  "ate": 26,
+  "texto": [
+   "3 perguntas antes",
+   "de pagar a entrada",
+   "*de um off-plan*"
+  ],
+  "cap": "@pauloolivadubai Faz essas três pro seu corretor, inclusive pra mim:\n\n1. O projeto tá registrado no Dubai Land Department e o dinheiro vai pra conta escrow?\n2. Qual é a data de entrega no contrato e o que acontece se atrasar?\n3. A partir de quantos % pagos eu posso revender?\n\nSe a resposta enrolar, não paga. Salva pra não esquecer 👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "O que perguntar antes de dar a entrada num off-plan",
+  "y": 1010,
+  "tam": 84,
+  "vel": 0.75,
+  "escuro": 0.64,
+  "n": 29,
+  "mus": 16.31
+ },
+ {
+  "id": "p11-real-madrid",
+  "tipo": "frase",
+  "v": "basquete",
+  "de": 7.5,
+  "ate": 14.5,
+  "texto": [
+   "Achou que em Dubai",
+   "só tinha prédio?",
+   "*Real Madrid na quadra.*"
+  ],
+  "cap": "@pauloolivadubai O time de basquete de Dubai ganhou do Real Madrid duas vezes em casa em 2026: 93 a 85 em fevereiro e 78 a 77 em setembro. Você sabia que Dubai joga a EuroLeague? 👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "Real Madrid jogando em Dubai, e não é futebol",
+  "y": 330,
+  "tam": 78,
+  "n": 30,
+  "mus": 21.75
+ },
+ {
+  "id": "e4-weekend",
+  "tipo": "lista",
+  "v": "m_weekend",
+  "de": 0,
+  "ate": 8.13,
+  "texto": [
+   "Your perfect Dubai weekend.",
+   "Pick 3, delete the rest."
+  ],
+  "cap": "@pauloolivadubai Drop your 3 numbers. No cheating 👇\n\nFollow for the real Dubai 🇦🇪",
+  "yt": "Build your perfect Dubai weekend: pick only 3",
+  "itens": [
+   "Infinity pool at sunset",
+   "Beach club with friends",
+   "Boat day",
+   "EuroLeague night",
+   "Getting lost in the souk",
+   "Roof down, no destination",
+   "Coffee under a glass dome",
+   "*“Just viewing” one more apartment*"
+  ],
+  "capa": [
+   "Your perfect",
+   "Dubai weekend.",
+   "*Pick 3.*"
+  ],
+  "tamcapa": 100,
+  "n": 31,
+  "mus": 0
+ },
+ {
+  "id": "h6-nao-parecem-dubai",
+  "tipo": "manchete",
+  "v": "domo",
+  "de": 7.4,
+  "ate": 14.6,
+  "texto": [
+   "5 lugares que",
+   "*não parecem Dubai*"
+  ],
+  "cap": "@pauloolivadubai E ficam todos aqui:\n\n1. Hatta: montanha, represa e caiaque\n2. Ras Al Khor: flamingo com o skyline atrás\n3. Al Qudra: lago no meio do deserto\n4. Al Fahidi: bairro antigo com torre de vento\n5. The Green Planet: uma floresta tropical dentro de um prédio\n\nSalva pra sua viagem. Qual você ia primeiro? 👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "Isso também é Dubai",
+  "y": 330,
+  "tam": 92,
+  "escuro": 0.7,
+  "n": 32,
+  "mus": 5.43
+ },
+ {
+  "id": "p05-drive-home",
+  "tipo": "frase",
+  "v": "dirigindo",
+  "de": 8.6,
+  "ate": 16,
+  "texto": [
+   "That drive home when",
+   "you remember",
+   "*you actually live here.*"
+  ],
+  "cap": "@pauloolivadubai Tag who you'd call from this drive 🌙\n\nFollow for the real Dubai 🇦🇪",
+  "yt": "That night drive when you remember you live in Dubai",
+  "y": 330,
+  "tam": 78,
+  "n": 33,
+  "mus": 10.87
+ },
+ {
+  "id": "h5-tres-numeros",
+  "tipo": "manchete",
+  "v": "viter",
+  "de": 26.1,
+  "ate": 33,
+  "texto": [
+   "3 números pra olhar",
+   "antes do preço do",
+   "*metro quadrado*"
+  ],
+  "cap": "@pauloolivadubai Preço por metro sozinho não diz muita coisa:\n\n1. O condomínio por pé quadrado, porque ele volta todo ano\n2. Quanto do pagamento fica pra entrega das chaves\n3. Quantos apês iguais ao seu ficam prontos no mesmo prédio e no mesmo ano\n\nVocê já perguntou algum desses? 👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "Antes do preço por metro, olha isso",
+  "y": 1010,
+  "tam": 84,
+  "escuro": 0.64,
+  "n": 34,
+  "mus": 16.31
+ },
+ {
+  "id": "e5-broker-hears",
+  "tipo": "lista",
+  "v": "viter",
+  "de": 16.9,
+  "ate": 20.9,
+  "texto": [
+   "8 things every broker",
+   "in Dubai hears"
+  ],
+  "cap": "@pauloolivadubai Which one have you said? I won't tell anyone 😂👇\n\nFollow for the real Dubai 🇦🇪",
+  "yt": "8 things every Dubai broker hears",
+  "itens": [
+   "“I'm just looking”",
+   "“Send me everything you have”",
+   "“Sea view. But cheap.”",
+   "“My cousin says wait”",
+   "“Is that your best price?”",
+   "“Let me ask my wife”",
+   "“I'll decide next month”",
+   "*“Is that one still available?”*"
+  ],
+  "vel": 0.5,
+  "capa": [
+   "8 things every",
+   "*broker in Dubai*",
+   "hears"
+  ],
+  "n": 35,
+  "mus": 21.75
+ },
+ {
+  "id": "p09-ninguem-vai-embora",
+  "tipo": "frase",
+  "v": "piscnoite",
+  "de": 0.2,
+  "ate": 9.2,
+  "texto": [
+   "São 10 da noite",
+   "e ninguém quer",
+   "*voltar pra casa.*"
+  ],
+  "cap": "@pauloolivadubai Marca quem sempre fala “só mais um pouquinho” 😂👇\n\nMe segue pra ver a Dubai de verdade 🇦🇪",
+  "yt": "10 da noite em Dubai e ninguém vai embora",
+  "y": 330,
+  "tam": 84,
+  "vel": 1.15,
+  "n": 36,
+  "mus": 0
+ }
+]
