@@ -801,7 +801,7 @@
   "tipo": "frase",
   "v": "piscnoite",
   "de": 0.2,
-  "ate": 9.2,
+  "ate": 7.6,
   "texto": [
    "São 10 da noite",
    "e ninguém quer",
@@ -811,7 +811,7 @@
   "yt": "10 da noite em Dubai e ninguém vai embora",
   "y": 330,
   "tam": 84,
-  "vel": 1.15,
+  "vel": 1.05,
   "n": 36,
   "mus": 0
  }
