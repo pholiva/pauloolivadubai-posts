@@ -1,0 +1,509 @@
+{
+ "saida": "reel-falado-entrada",
+ "musica": "musica.wav",
+ "voz": true,
+ "volume_musica": 0.1,
+ "cenas": [
+  {
+   "visual": "nao",
+   "arquivo": "falag.mp4",
+   "de": 5.76,
+   "ate": 8.02,
+   "recorte": [
+    40,
+    100,
+    640,
+    1138
+   ],
+   "zoom": [
+    1.0,
+    1.02
+   ],
+   "foco_y": 0.45,
+   "transicao": "corte"
+  },
+  {
+   "visual": "nao",
+   "arquivo": "falag.mp4",
+   "de": 9.4,
+   "ate": 10.74,
+   "recorte": [
+    40,
+    100,
+    640,
+    1138
+   ],
+   "zoom": [
+    1.08,
+    1.1
+   ],
+   "foco_y": 0.45,
+   "transicao": "corte"
+  },
+  {
+   "arquivo": "canal.mp4",
+   "de": 13.0,
+   "ate": 14.48,
+   "som": [
+    "falag.mp4",
+    10.74
+   ],
+   "zoom": [
+    1,
+    1.05
+   ],
+   "transicao": "corte"
+  },
+  {
+   "visual": "nao",
+   "arquivo": "falag.mp4",
+   "de": 12.7,
+   "ate": 15.47,
+   "recorte": [
+    40,
+    100,
+    640,
+    1138
+   ],
+   "zoom": [
+    1.0,
+    1.02
+   ],
+   "foco_y": 0.45,
+   "transicao": "corte"
+  },
+  {
+   "visual": "nao",
+   "arquivo": "falag.mp4",
+   "de": 16.36,
+   "ate": 20.0,
+   "recorte": [
+    40,
+    100,
+    640,
+    1138
+   ],
+   "zoom": [
+    1.08,
+    1.1
+   ],
+   "foco_y": 0.45,
+   "transicao": "corte"
+  },
+  {
+   "visual": "nao",
+   "arquivo": "falag.mp4",
+   "de": 21.36,
+   "ate": 22.27,
+   "recorte": [
+    40,
+    100,
+    640,
+    1138
+   ],
+   "zoom": [
+    1.0,
+    1.02
+   ],
+   "foco_y": 0.45,
+   "transicao": "corte"
+  },
+  {
+   "visual": "nao",
+   "arquivo": "falag.mp4",
+   "de": 23.0,
+   "ate": 26.6,
+   "recorte": [
+    40,
+    100,
+    640,
+    1138
+   ],
+   "zoom": [
+    1.08,
+    1.1
+   ],
+   "foco_y": 0.45,
+   "transicao": "corte"
+  },
+  {
+   "visual": "nao",
+   "arquivo": "falag.mp4",
+   "de": 27.28,
+   "ate": 30.66,
+   "recorte": [
+    40,
+    100,
+    640,
+    1138
+   ],
+   "zoom": [
+    1.0,
+    1.02
+   ],
+   "foco_y": 0.45,
+   "transicao": "corte"
+  },
+  {
+   "visual": "nao",
+   "arquivo": "falag.mp4",
+   "de": 31.68,
+   "ate": 33.38,
+   "recorte": [
+    40,
+    100,
+    640,
+    1138
+   ],
+   "zoom": [
+    1.08,
+    1.1
+   ],
+   "foco_y": 0.45,
+   "transicao": "corte"
+  },
+  {
+   "visual": "nao",
+   "arquivo": "falag.mp4",
+   "de": 34.1,
+   "ate": 36.85,
+   "recorte": [
+    40,
+    100,
+    640,
+    1138
+   ],
+   "zoom": [
+    1.0,
+    1.02
+   ],
+   "foco_y": 0.45,
+   "transicao": "corte"
+  },
+  {
+   "visual": "nao",
+   "arquivo": "falag.mp4",
+   "de": 64.1,
+   "ate": 65.72,
+   "recorte": [
+    40,
+    100,
+    640,
+    1138
+   ],
+   "zoom": [
+    1.08,
+    1.1
+   ],
+   "foco_y": 0.45,
+   "transicao": "corte"
+  },
+  {
+   "visual": "nao",
+   "arquivo": "falag.mp4",
+   "de": 66.17,
+   "ate": 68.98,
+   "recorte": [
+    40,
+    100,
+    640,
+    1138
+   ],
+   "zoom": [
+    1.0,
+    1.02
+   ],
+   "foco_y": 0.45,
+   "transicao": "corte"
+  },
+  {
+   "visual": "nao",
+   "arquivo": "falag.mp4",
+   "de": 72.63,
+   "ate": 74.5,
+   "recorte": [
+    40,
+    100,
+    640,
+    1138
+   ],
+   "zoom": [
+    1.08,
+    1.1
+   ],
+   "foco_y": 0.45,
+   "transicao": "corte"
+  },
+  {
+   "visual": "nao",
+   "arquivo": "falag.mp4",
+   "de": 75.0,
+   "ate": 75.9,
+   "recorte": [
+    40,
+    100,
+    640,
+    1138
+   ],
+   "zoom": [
+    1.0,
+    1.02
+   ],
+   "foco_y": 0.45,
+   "transicao": "corte"
+  },
+  {
+   "visual": "nao",
+   "arquivo": "falag.mp4",
+   "de": 81.53,
+   "ate": 84.62,
+   "recorte": [
+    40,
+    100,
+    640,
+    1138
+   ],
+   "zoom": [
+    1.08,
+    1.1
+   ],
+   "foco_y": 0.45,
+   "transicao": "corte"
+  },
+  {
+   "visual": "nao",
+   "arquivo": "falag.mp4",
+   "de": 85.68,
+   "ate": 86.72,
+   "recorte": [
+    40,
+    100,
+    640,
+    1138
+   ],
+   "zoom": [
+    1.0,
+    1.02
+   ],
+   "foco_y": 0.45,
+   "transicao": "corte"
+  },
+  {
+   "arquivo": "burj.mp4",
+   "de": 0.4,
+   "ate": 2.2,
+   "som": [
+    "falag.mp4",
+    86.98
+   ],
+   "zoom": [
+    1,
+    1.05
+   ],
+   "transicao": "corte"
+  },
+  {
+   "visual": "nao",
+   "arquivo": "falag.mp4",
+   "de": 94.19,
+   "ate": 95.18,
+   "recorte": [
+    40,
+    100,
+    640,
+    1138
+   ],
+   "zoom": [
+    1.08,
+    1.1
+   ],
+   "foco_y": 0.45,
+   "transicao": "corte"
+  },
+  {
+   "visual": "nao",
+   "arquivo": "falag.mp4",
+   "de": 95.44,
+   "ate": 98.05,
+   "recorte": [
+    40,
+    100,
+    640,
+    1138
+   ],
+   "zoom": [
+    1.0,
+    1.02
+   ],
+   "foco_y": 0.45,
+   "transicao": "corte"
+  },
+  {
+   "visual": "nao",
+   "arquivo": "falag.mp4",
+   "de": 99.12,
+   "ate": 99.95,
+   "recorte": [
+    40,
+    100,
+    640,
+    1138
+   ],
+   "zoom": [
+    1.08,
+    1.1
+   ],
+   "foco_y": 0.45,
+   "transicao": "corte"
+  },
+  {
+   "visual": "nao",
+   "arquivo": "falag.mp4",
+   "de": 100.62,
+   "ate": 101.75,
+   "recorte": [
+    40,
+    100,
+    640,
+    1138
+   ],
+   "zoom": [
+    1.0,
+    1.02
+   ],
+   "foco_y": 0.45,
+   "transicao": "corte"
+  }
+ ],
+ "legendas": [
+  {
+   "de": 0,
+   "ate": 2.26,
+   "texto": "Vocês estão vendo\nesses prédios aí atrás?"
+  },
+  {
+   "de": 2.26,
+   "ate": 3.6,
+   "texto": "Um dois quartos\nna planta"
+  },
+  {
+   "de": 3.6,
+   "ate": 5.08,
+   "texto": "aqui em *Business Bay*"
+  },
+  {
+   "de": 5.08,
+   "ate": 7.85,
+   "texto": "sai por quase\n*6 milhões de reais*"
+  },
+  {
+   "de": 7.85,
+   "ate": 11.49,
+   "texto": "E tem brasileiro achando\nque só entra com *10%*"
+  },
+  {
+   "de": 11.49,
+   "ate": 12.4,
+   "texto": "*Não é bem assim*"
+  },
+  {
+   "de": 12.4,
+   "ate": 16.0,
+   "texto": "Os 10% dão uns *575 mil*"
+  },
+  {
+   "de": 16.0,
+   "ate": 19.38,
+   "texto": "Só que tem mais *4%*\nda taxa de registro"
+  },
+  {
+   "de": 19.38,
+   "ate": 21.08,
+   "texto": "que é *você* quem paga"
+  },
+  {
+   "de": 21.08,
+   "ate": 23.83,
+   "texto": "Ou seja,\n*mais 230 mil*"
+  },
+  {
+   "de": 23.83,
+   "ate": 25.45,
+   "texto": "Então, separa"
+  },
+  {
+   "de": 25.45,
+   "ate": 28.26,
+   "texto": "*uns 800 mil*\npra começar"
+  },
+  {
+   "de": 28.26,
+   "ate": 30.13,
+   "texto": "E eu vou ser sincero:"
+  },
+  {
+   "de": 30.13,
+   "ate": 31.03,
+   "texto": "aqui *não é barato*"
+  },
+  {
+   "de": 31.03,
+   "ate": 34.12,
+   "texto": "O metro sai *mais caro*\ndo que a média no Itaim"
+  },
+  {
+   "de": 34.12,
+   "ate": 35.16,
+   "texto": "Faz a conta"
+  },
+  {
+   "de": 35.16,
+   "ate": 36.96,
+   "texto": "antes de se *apaixonar pela vista*"
+  },
+  {
+   "de": 36.96,
+   "ate": 37.95,
+   "texto": "Comenta *DUBAI*"
+  },
+  {
+   "de": 37.95,
+   "ate": 40.56,
+   "texto": "que eu te mando a *conta\ncompleta*, de graça"
+  },
+  {
+   "de": 40.56,
+   "ate": 41.39,
+   "texto": "E me segue"
+  },
+  {
+   "de": 41.39,
+   "ate": 42.52,
+   "texto": "pra ver *Dubai de verdade*"
+  }
+ ],
+ "manchetes": [
+  {
+   "de": 0,
+   "ate": 28.26,
+   "texto": "Entrar num apê em Dubai\n*não custa só 10%*"
+  },
+  {
+   "de": 28.26,
+   "ate": 36.96,
+   "texto": "Faz a conta\n*antes da vista*"
+  },
+  {
+   "de": 36.96,
+   "ate": 42.52000000000002,
+   "texto": "Me segue pra ver a\n*Dubai de verdade*"
+  }
+ ],
+ "capa": {
+  "visual": "nao",
+  "arquivo": "falag.mp4",
+  "tempo": 9.2,
+  "texto": "10%? *Não é\nbem assim*",
+  "y": 245
+ }
+}
